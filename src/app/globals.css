@@ -130,7 +130,7 @@ body {
 
 /* Landing background image (Home + footer area on inner pages) */
 .bv-bg {
-  background: url('/img/DESCKTOP-LANDING-BACKGROUND.png') center / cover no-repeat;
+  background: url('/img/landing-background.avif') center / cover no-repeat;
 }
 
 /* ===================================================== */

@@ -1,0 +1,32 @@
+{
+  "Home": {
+    "hero": {
+      "title": "BAJO VIGILANCIA MUSIC & DESIGN",
+      "subtitle": "Ayudamos a artistas a convertir sus proyectos en marcas con personalidad, combinando sonido, identidad visual y presencia digital.",
+      "description": "Mezcla, mastering, branding y desarrollo web para artistas independientes.",
+      "cta": "¿Preparando tu próximo lanzamiento?",
+      "ctaLink": "Hablemos.",
+      "ctaAria": "Contacta con Bajo Vigilancia para hablar sobre tu proyecto"
+    }
+  },
+  "Navigation": {
+    "home": "INICIO",
+    "services": "SERVICIOS",
+    "team": "EQUIPO",
+    "artists": "ARTISTAS",
+    "contact": "CONTACTO",
+    "faq": "FAQ",
+    "login": "LOGIN",
+
+    "submenu": {
+      "mix": "MEZCLA",
+      "mastering": "MASTERING",
+      "studio": "ESTUDIO",
+      "design": "DISEÑO"
+    },
+
+    "openMenu": "Abrir menú de navegación",
+    "closeMenu": "Cerrar menú de navegación",
+    "mainNavigation": "Navegación principal"
+  }
+}

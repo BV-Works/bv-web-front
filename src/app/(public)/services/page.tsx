@@ -33,108 +33,110 @@ const STUDIO_PHOTOS = Array.from({ length: 9 }, (_, i) => ({
 
 export default function ServicesPage() {
   return (
-    <div>
-      {/* Intro */}
-      <section className="relative px-12 py-16 max-md:px-6">
-        <div className="flex flex-col">
-          <h1 className="mb-4 mt-0 font-title text-6xl font-extrabold text-pink">SERVICIOS</h1>
+    <PublicShell variant="corporate">
+      <div>
+        {/* Intro */}
+        <section className="relative px-12 py-16 max-md:px-6">
+          <div className="flex flex-col">
+            <h1 className="mb-4 mt-0 font-title text-6xl font-extrabold text-pink">SERVICIOS</h1>
+            <p className="text-justify text-base italic">
+              Aquí encontrarás todos los servicios que ofrecemos en{' '}
+              <span className="font-extrabold not-italic text-pink">BAJO VIGILANCIA MUSIC</span>.
+            </p>
+            <h2 className="mt-2 text-3xl">¿Cómo puedo contratar sus servicios?</h2>
+            <p className="text-justify text-base italic">
+              Puedes contactarnos a través de nuestro formulario en la página de contacto o
+              enviándonos un correo electrónico a:{' '}
+              <a href="mailto:music@bajovigilancia.com" className="font-extrabold text-pink">
+                music@bajovigilancia.com
+              </a>
+              .
+            </p>
+            <p className="text-justify text-base italic">
+              La mayoría de nuestros servicios son{' '}
+              <span className="font-extrabold not-italic text-pink">online</span>, por lo que te
+              responderemos lo antes posible y además podremos conectar por video llamada para
+              aclarar cualquier duda sobre tu proyecto.
+            </p>
+          </div>
+        </section>
+
+        {/* Mezcla */}
+        <section id="mix" className="px-12 py-16 max-md:px-6">
+          <h2 className="mt-2 text-3xl">MEZCLA</h2>
           <p className="text-justify text-base italic">
-            Aquí encontrarás todos los servicios que ofrecemos en{' '}
-            <span className="font-extrabold not-italic text-pink">BAJO VIGILANCIA MUSIC</span>.
+            Realizamos la limpieza de tus pistas, ajustamos la ecualización, la dinámica, el tono y
+            el volumen en consonancia con el estilo y la intención artística del proyecto.
           </p>
-          <h2 className="mt-2 text-3xl">¿Cómo puedo contratar sus servicios?</h2>
-          <p className="text-justify text-base italic">
-            Puedes contactarnos a través de nuestro formulario en la página de contacto o
-            enviándonos un correo electrónico a:{' '}
-            <a href="mailto:music@bajovigilancia.com" className="font-extrabold text-pink">
-              music@bajovigilancia.com
-            </a>
-            .
-          </p>
-          <p className="text-justify text-base italic">
-            La mayoría de nuestros servicios son{' '}
-            <span className="font-extrabold not-italic text-pink">online</span>, por lo que te
-            responderemos lo antes posible y además podremos conectar por video llamada para aclarar
-            cualquier duda sobre tu proyecto.
-          </p>
-        </div>
-      </section>
-
-      {/* Mezcla */}
-      <section id="mix" className="px-12 py-16 max-md:px-6">
-        <h2 className="mt-2 text-3xl">MEZCLA</h2>
-        <p className="text-justify text-base italic">
-          Realizamos la limpieza de tus pistas, ajustamos la ecualización, la dinámica, el tono y el
-          volumen en consonancia con el estilo y la intención artística del proyecto.
-        </p>
-        <LastParagraph>
-          Trabajamos tanto con instrumentales como con voces, asegurando un sonido profesional y
-          equilibrado entre los distintos elementos de la mezcla.
-        </LastParagraph>
-        <ServiceMedia
-          image="/img/MARKETING-IMG-3.png"
-          text="Mezclar una canción es el proceso de combinar y ajustar todas las pistas de audio grabadas (como voces, instrumentos y efectos) para que suenen de manera equilibrada y coherente. Esto incluye:"
-          features={MIX_FEATURES}
-        />
-      </section>
-
-      {/* Mastering */}
-      <section id="master" className="px-12 py-16 max-md:px-6">
-        <h2 className="mt-2 text-3xl">MASTERING</h2>
-        <p className="text-justify text-base italic">
-          Contamos con una sala de monitorización acústicamente tratada y con un equipo de alta
-          calidad para garantizar un resultado profesional.
-        </p>
-        <p className="text-justify text-base italic">
-          Optimizamos tu track, ajustando ecualización, dinámica y volumen para asegurar que suene
-          bien en todos los sistemas de reproducción y plataformas digitales.
-        </p>
-        <LastParagraph>
-          Podemos trabajar con un solo archivo de audio que incluya la mezcla final de las voces
-          sobre la instrumental. Aunque personalmente nos gusta que nos enviéis las 2 pistas
-          separadas (la vocal y la instrumental) para tener más control sobre el proceso.
-        </LastParagraph>
-        <ServiceMedia
-          image="/img/MARKETING-IMG-1.png"
-          text="Hacer un “Master” de una canción es el último paso en el proceso de producción musical, que consiste en preparar la grabación final para su distribución. Esto incluye:"
-          features={MASTER_FEATURES}
-        />
-      </section>
-
-      {/* Diseño */}
-      <section id="design" className="px-12 py-16 max-md:px-6">
-        <h2 className="mt-2 text-3xl">DISEÑO</h2>
-        <LastParagraph>
-          Ofrecemos un servicio de diseño integral, cualquier idea que tengas la transformamos en
-          una imagen única.
-        </LastParagraph>
-        <DragCarousel images={DESIGN_COVERS} />
-      </section>
-
-      {/* Estudio */}
-      <section id="studio" className="px-12 py-16 max-md:px-6">
-        <h2 className="mt-2 text-3xl">ESTUDIO</h2>
-        <p className="text-justify text-base italic">
-          Todos nuestros servicios están disponibles de manera online. Pero si vives en Asturias o
-          te apetece visitar esta maravillosa provincia también puedes venir a nuestro estudio.
-        </p>
-        <LastParagraph>
-          Aquí os dejamos una muestra de nuestro espacio de trabajo con una actuación en vivo de uno
-          de los integrantes de nuestro equipo.
-        </LastParagraph>
-        <div className="mx-auto mb-8 aspect-video w-full max-w-[900px]">
-          <iframe
-            className="h-full w-full border-0"
-            src="https://www.youtube-nocookie.com/embed/jlKeclWUtBI?si=vhAVYtA5p2k5CATq"
-            title="YouTube video player"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            referrerPolicy="strict-origin-when-cross-origin"
-            allowFullScreen
+          <LastParagraph>
+            Trabajamos tanto con instrumentales como con voces, asegurando un sonido profesional y
+            equilibrado entre los distintos elementos de la mezcla.
+          </LastParagraph>
+          <ServiceMedia
+            image="/img/MARKETING-IMG-3.png"
+            text="Mezclar una canción es el proceso de combinar y ajustar todas las pistas de audio grabadas (como voces, instrumentos y efectos) para que suenen de manera equilibrada y coherente. Esto incluye:"
+            features={MIX_FEATURES}
           />
-        </div>
-        <DragCarousel images={STUDIO_PHOTOS} />
-      </section>
-    </div>
+        </section>
+
+        {/* Mastering */}
+        <section id="master" className="px-12 py-16 max-md:px-6">
+          <h2 className="mt-2 text-3xl">MASTERING</h2>
+          <p className="text-justify text-base italic">
+            Contamos con una sala de monitorización acústicamente tratada y con un equipo de alta
+            calidad para garantizar un resultado profesional.
+          </p>
+          <p className="text-justify text-base italic">
+            Optimizamos tu track, ajustando ecualización, dinámica y volumen para asegurar que suene
+            bien en todos los sistemas de reproducción y plataformas digitales.
+          </p>
+          <LastParagraph>
+            Podemos trabajar con un solo archivo de audio que incluya la mezcla final de las voces
+            sobre la instrumental. Aunque personalmente nos gusta que nos enviéis las 2 pistas
+            separadas (la vocal y la instrumental) para tener más control sobre el proceso.
+          </LastParagraph>
+          <ServiceMedia
+            image="/img/MARKETING-IMG-1.png"
+            text="Hacer un “Master” de una canción es el último paso en el proceso de producción musical, que consiste en preparar la grabación final para su distribución. Esto incluye:"
+            features={MASTER_FEATURES}
+          />
+        </section>
+
+        {/* Diseño */}
+        <section id="design" className="px-12 py-16 max-md:px-6">
+          <h2 className="mt-2 text-3xl">DISEÑO</h2>
+          <LastParagraph>
+            Ofrecemos un servicio de diseño integral, cualquier idea que tengas la transformamos en
+            una imagen única.
+          </LastParagraph>
+          <DragCarousel images={DESIGN_COVERS} />
+        </section>
+
+        {/* Estudio */}
+        <section id="studio" className="px-12 py-16 max-md:px-6">
+          <h2 className="mt-2 text-3xl">ESTUDIO</h2>
+          <p className="text-justify text-base italic">
+            Todos nuestros servicios están disponibles de manera online. Pero si vives en Asturias o
+            te apetece visitar esta maravillosa provincia también puedes venir a nuestro estudio.
+          </p>
+          <LastParagraph>
+            Aquí os dejamos una muestra de nuestro espacio de trabajo con una actuación en vivo de
+            uno de los integrantes de nuestro equipo.
+          </LastParagraph>
+          <div className="mx-auto mb-8 aspect-video w-full max-w-[900px]">
+            <iframe
+              className="h-full w-full border-0"
+              src="https://www.youtube-nocookie.com/embed/jlKeclWUtBI?si=vhAVYtA5p2k5CATq"
+              title="YouTube video player"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerPolicy="strict-origin-when-cross-origin"
+              allowFullScreen
+            />
+          </div>
+          <DragCarousel images={STUDIO_PHOTOS} />
+        </section>
+      </div>
+    </PublicShell>
   );
 }
 
