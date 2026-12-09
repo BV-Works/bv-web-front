@@ -8,7 +8,7 @@
     "dev:prod": "dotenv -e .env.production -- next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint",
+    "lint": "eslint .",
     "type-check": "tsc --noEmit",
     "format": "prettier . --write",
     "clean": "rm -rf .next",

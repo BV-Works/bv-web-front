@@ -33,3 +33,12 @@ export interface ChangePasswordFormData {
   newPassword: string;
   confirmPassword: string;
 }
+
+export interface ContactFormData {
+  name: string;
+  email: string;
+  subject?: string;
+  message: string;
+  privacyAcknowledged: boolean;
+  website: string;
+}
