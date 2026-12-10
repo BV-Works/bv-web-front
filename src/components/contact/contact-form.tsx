@@ -1,12 +1,12 @@
 'use client';
 
-import { useState, type FormEvent } from 'react';
+import { useState, type SubmitEvent } from 'react';
 import Link from 'next/link';
 import { useTranslations } from 'next-intl';
-
 import { contactApi } from '@/lib/api/contact.api';
 import type { ContactFormData } from '@/types/forms';
 
+import { TurnstileWidget } from './turnstile-widget';
 import { Card, CardContent, CardDescription, CardHeader } from '@/components/ui/card';
 
 import { Button } from '@/components/ui/button';
@@ -29,14 +29,22 @@ export function ContactForm() {
   const t = useTranslations('Contact');
 
   const [status, setStatus] = useState<FormStatus>('idle');
+  const [turnstileToken, setTurnstileToken] = useState<string | null>(null);
+  const [turnstileResetKey, setTurnstileResetKey] = useState(0);
+  const [turnstileError, setTurnstileError] = useState(false);
+
+  const siteKey = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY;
 
   const isSubmitting = status === 'submitting';
 
-  const handleSubmit = async (event: FormEvent<HTMLFormElement>) => {
+  const handleSubmit = async (event: SubmitEvent<HTMLFormElement>) => {
     event.preventDefault();
 
     if (isSubmitting) return;
-
+    if (!turnstileToken) {
+      setTurnstileError(true);
+      return;
+    }
     const form = event.currentTarget;
     const formData = new FormData(form);
 
@@ -49,6 +57,7 @@ export function ContactForm() {
       message: String(formData.get('message') ?? '').trim(),
       privacyAcknowledged: formData.get('privacyAcknowledged') === 'true',
       website: String(formData.get('website') ?? ''),
+      turnstileToken,
     };
 
     setStatus('submitting');
@@ -56,12 +65,19 @@ export function ContactForm() {
     try {
       await contactApi.submit(data);
 
-      // Reset only after a successful submission.
       form.reset();
+
+      setTurnstileToken(null);
+      setTurnstileError(false);
+      setTurnstileResetKey((current) => current + 1);
 
       setStatus('success');
     } catch {
-      // Preserve the user's data so they can retry.
+      // A token must never be reused after a submission attempt.
+      setTurnstileToken(null);
+      setTurnstileError(false);
+      setTurnstileResetKey((current) => current + 1);
+
       setStatus('error');
     }
   };
@@ -233,10 +249,40 @@ export function ContactForm() {
               </label>
             </div>
 
+            {/* Widget container  */}
+            <div className="border-t border-foreground/15 pt-6">
+              {siteKey ? (
+                <TurnstileWidget
+                  siteKey={siteKey}
+                  resetKey={turnstileResetKey}
+                  onTokenChange={(token) => {
+                    setTurnstileToken(token);
+                    setTurnstileError(false);
+                  }}
+                  onError={() => {
+                    setTurnstileError(true);
+                  }}
+                  onExpired={() => {
+                    setTurnstileError(true);
+                  }}
+                />
+              ) : (
+                <p role="alert" className="text-xs text-destructive">
+                  {t('formError')}
+                </p>
+              )}
+
+              {turnstileError && (
+                <p role="alert" className="mt-2 text-xs text-destructive">
+                  {t('formError')}
+                </p>
+              )}
+            </div>
+
             <div className="pt-2">
               <Button
                 type="submit"
-                disabled={isSubmitting}
+                disabled={isSubmitting || !turnstileToken || !siteKey}
                 className="
                   w-full
                   font-display

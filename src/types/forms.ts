@@ -41,4 +41,5 @@ export interface ContactFormData {
   message: string;
   privacyAcknowledged: boolean;
   website: string;
+  turnstileToken: string;
 }
