@@ -34,6 +34,7 @@ export function DecorativeCorners({
         <span
           key={position}
           aria-hidden="true"
+          role="presentation"
           className={cn('bv-corner', POSITION_CLASSES[position], className)}
         />
       ))}

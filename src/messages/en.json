@@ -1,0 +1,486 @@
+{
+  "Home": {
+    "hero": {
+      "title": "BAJO VIGILANCIA MUSIC & DESIGN",
+      "subtitle": "We help independent artists turn their projects into distinctive brands through sound, visual identity and digital presence.",
+      "description": "Online mixing, mastering, branding and web design for independent artists.",
+      "cta": "Working on your next release?",
+      "ctaLink": "Let's talk.",
+      "ctaAria": "Contact us about your project"
+    }
+  },
+
+  "Navigation": {
+    "home": "HOME",
+    "services": "SERVICES",
+    "team": "TEAM",
+    "artists": "ARTISTS",
+    "contact": "CONTACT",
+    "faq": "FAQ",
+    "login": "LOGIN",
+
+    "submenu": {
+      "mix": "MIXING",
+      "mastering": "MASTERING",
+      "studio": "STUDIO",
+      "design": "DESIGN"
+    },
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close navigation menu",
+    "mainNavigation": "Main navigation"
+  },
+
+  "Footer": {
+    "brand": "BAJO VIGILANCIA",
+    "copyright": "All rights reserved.",
+    "navigation": "Footer navigation",
+    "contact": "CONTACT",
+    "faq": "FREQUENTLY ASKED QUESTIONS",
+    "legalNotice": "LEGAL NOTICE",
+    "privacy": "PRIVACY POLICY",
+    "cookies": "COOKIE POLICY",
+    "accessibility": "ACCESSIBILITY",
+    "soundBetterTitle": "Bajo Vigilancia Music profile on SoundBetter",
+    "soundBetterAlt": "Bajo Vigilancia Music, Mixing and Mastering Engineer on SoundBetter"
+  },
+
+  "Legal": {
+    "title": "Legal notice",
+    "introduction": "Information about the ownership, terms of use and legal aspects relating to this website.",
+    "lastUpdated": "Last updated: December 2026.",
+    "sections": {
+      "identification": {
+        "title": "Identification details",
+        "paragraphs": [
+          "This website is owned by Bajo Vigilancia, a trade name used to identify professional activities related to music, design, audiovisual production and digital solutions development.",
+          "The owner's identification details will be added before this legal notice is finally published:"
+        ],
+        "details": [
+          {
+            "label": "Owner",
+            "value": "To be confirmed"
+          },
+          {
+            "label": "Trade name",
+            "value": "Bajo Vigilancia"
+          },
+          {
+            "label": "Tax identification number",
+            "value": "To be confirmed"
+          },
+          {
+            "label": "Address",
+            "value": "To be confirmed"
+          },
+          {
+            "label": "Email address",
+            "value": "To be confirmed"
+          }
+        ]
+      },
+      "purpose": {
+        "title": "Purpose of the website",
+        "paragraphs": [
+          "This website aims to introduce Bajo Vigilancia, its professional activities, services, projects and collaborators, and to provide a way for people interested in its work to get in touch.",
+          "The published information is primarily intended to provide information about the services offered. Enquiries, quotation requests and potential commissions will be handled through direct contact and subsequent communication between the parties.",
+          "Publishing information about a service does not in itself constitute a binding contractual offer or enable that service to be commissioned automatically through this website.",
+          "Access to and use of this website grants the status of user and implies acceptance of the provisions set out in this legal notice, insofar as they apply."
+        ]
+      },
+      "responsibility": {
+        "title": "Liability",
+        "paragraphs": [
+          "Bajo Vigilancia endeavours to ensure that the information published on this website is clear, up to date and appropriate for its intended purpose. However, it does not guarantee that the content will be free from errors, omissions or access interruptions.",
+          "The owner shall not be liable for any damage or loss arising from the use of this website or the information contained therein, except where applicable law provides otherwise.",
+          "This website may contain links to third-party websites, platforms or services. These links are provided for informational purposes or to facilitate access to external services. Bajo Vigilancia does not necessarily control their content, terms of use, privacy policies or availability. Users should therefore consult the applicable terms and policies of those platforms.",
+          "Access to this website may be temporarily interrupted due to maintenance, technical incidents, force majeure or other circumstances."
+        ]
+      },
+      "dataProtection": {
+        "title": "Personal data protection",
+        "paragraphs": [
+          "Any processing of personal data that may take place through this website will be carried out in accordance with the applicable personal data protection legislation."
+        ],
+        "linkBefore": "Information about the data controller, purposes, legal bases, recipients, retention periods and the rights of data subjects is provided in the",
+        "linkText": "Privacy Policy"
+      },
+      "intellectualProperty": {
+        "title": "Intellectual and industrial property",
+        "paragraphs": [
+          "The content of this website, including but not limited to texts, photographs, illustrations, designs, logos, graphic elements, musical compositions, recordings, audiovisual productions and code, may be protected by applicable intellectual and industrial property legislation.",
+          "The rights to such content belong to Bajo Vigilancia or to the respective authors, collaborators, clients or legitimate rights holders, as applicable. The presence of content on this website does not necessarily mean that all rights to it belong to the website owner.",
+          "Unless expressly authorised by the rights holders or permitted by law, the reproduction, distribution, public communication, transformation or any other form of exploitation of the content is prohibited without the relevant prior authorisation.",
+          "Third-party trademarks, trade names, logos and other identifying elements that may appear on this website belong to their respective owners."
+        ]
+      },
+      "externalServices": {
+        "title": "Third-party services and platforms",
+        "paragraphs": [
+          "Some features or content on this website may rely on external services, such as hosting, audiovisual playback, communication or professional profile platforms.",
+          "The use of these services may be subject to the terms, privacy policies and technologies of their respective providers. Bajo Vigilancia is not responsible for the operation of external services that it does not control."
+        ]
+      },
+      "applicableLaw": {
+        "title": "Applicable law",
+        "paragraphs": [
+          "This website and the general conditions governing access to and use of it shall be subject to the applicable Spanish and European legislation. Any dispute shall be submitted to the courts and tribunals with jurisdiction in accordance with the applicable law."
+        ]
+      },
+      "contact": {
+        "title": "Contact",
+        "linkBefore": "For any questions relating to this legal notice or the content of this website, you can contact Bajo Vigilancia through the",
+        "linkText": "contact page",
+        "paragraphs": []
+      }
+    }
+  },
+  "Accessibility": {
+    "title": "Accessibility",
+    "introduction": "Accessibility statement for the Bajo Vigilancia website, the criteria considered during its development and the channels available for reporting potential issues.",
+    "sections": {
+      "declaration": {
+        "title": "Accessibility statement",
+        "paragraphs": [
+          "Bajo Vigilancia is committed to working towards making this website accessible to as many people as possible, regardless of their abilities or the technology they use to access its content.",
+          "During the design, development and ongoing evolution of the website, the Web Content Accessibility Guidelines (WCAG) and the principles of the UNE-EN 301 549 standard are used as references. These references guide the development process but do not, in themselves, constitute a declaration of conformity."
+        ]
+      },
+      "compliance": {
+        "title": "Compliance status",
+        "paragraphs": [
+          "Website accessibility is part of an ongoing process of review and improvement as content and functionality are added and updated.",
+          "At this stage, no claim of full compliance with WCAG or UNE-EN 301 549 is made, as such compliance must be verified through the appropriate reviews and assessments. This statement describes the working criteria and accessibility objectives and does not constitute an independent certification of compliance."
+        ]
+      },
+      "measures": {
+        "title": "Accessibility measures and criteria",
+        "paragraphs": [
+          "The following aspects are considered during the design, development and review of the website, among others:"
+        ],
+        "items": [
+          "Use of an appropriate semantic structure to organise headings and content.",
+          "Keyboard navigation for interactive elements.",
+          "Visible focus indicators to identify interactive elements.",
+          "Accessible labels and names for controls and forms where necessary.",
+          "Alternative text for images that are relevant to understanding the content.",
+          "Appropriate identification of decorative elements to prevent them from creating unnecessary information for assistive technologies.",
+          "Responsive design for different screen sizes and devices.",
+          "Attention to readability, contrast and visual spacing between interactive elements."
+        ]
+      },
+      "limitations": {
+        "title": "Potentially inaccessible content",
+        "paragraphs": [
+          "Some audiovisual content or materials embedded from third-party platforms may present accessibility barriers that are not entirely dependent on the technical development of this website.",
+          "Certain content, components or features may also require further review, particularly as new sections, forms, media players or external services are introduced.",
+          "Any identified limitations will be reviewed progressively and, where feasible, alternatives or improvements will be considered to make the content more accessible."
+        ]
+      },
+      "technologies": {
+        "title": "Technologies used",
+        "paragraphs": [
+          "Website accessibility relies on standard web technologies such as HTML, CSS and JavaScript. Where necessary to provide semantic information or improve interaction with assistive technologies, WAI-ARIA attributes and patterns are used to complement semantic HTML."
+        ]
+      },
+      "contact": {
+        "title": "Feedback and contact",
+        "paragraphs": [
+          "If you encounter an accessibility barrier, navigation difficulty or any other issue related to accessing this website, you can report it so that it can be reviewed."
+        ],
+        "linkBefore": "To report an accessibility issue, you can use the",
+        "linkText": "contact page"
+      }
+    },
+    "dates": {
+      "prepared": "Date of preparation: to be confirmed.",
+      "reviewed": "Last reviewed: to be confirmed."
+    }
+  },
+  "Cookies": {
+    "title": "Cookie Policy",
+    "introduction": "This Cookie Policy explains the use of cookies and other technologies for storing and accessing information that may be used on the Bajo Vigilancia website.",
+    "lastUpdated": "Last updated: December 2026.",
+    "sections": {
+      "whatAreCookies": {
+        "title": "What are cookies and similar technologies?",
+        "paragraphs": [
+          "Cookies are small files that a website or third-party service may store in a user's browser. They allow information to be retained for a certain period and used in subsequent requests.",
+          "Other technologies with similar functions can also store information directly in the browser, such as localStorage and sessionStorage. Although these are not cookies in the strict sense, their use may also be subject to applicable regulations on storing and accessing information on users' devices.",
+          "These technologies may serve different purposes, such as enabling certain services to function, remembering preferences, protecting forms or collecting information about how a website is used."
+        ]
+      },
+      "currentServices": {
+        "title": "Website technologies and services",
+        "paragraphs": [
+          "Bajo Vigilancia uses external services for certain website functions, such as image delivery. Other tools are also planned for video playback and form protection.",
+          "The presence of an external provider does not necessarily mean that cookies are set or information is stored on the user's device. This depends on the function being used, its configuration and the technologies applied by each provider.",
+          "The following sections describe services currently used or planned for the project. Exact information about cookies, storage, purposes and retention periods will be completed after the relevant technical checks have been carried out."
+        ]
+      },
+      "cloudinary": {
+        "title": "Cloudinary",
+        "paragraphs": [
+          "Bajo Vigilancia uses Cloudinary to host, manage and deliver images displayed on the website.",
+          "Loading resources hosted by Cloudinary may involve communications between the browser and the provider's infrastructure. This version does not attribute any specific cookie or storage item to this service, as its behaviour must be checked on the deployed website.",
+          "Information about the provider's privacy practices and technologies can be found in Cloudinary's official documentation and policies."
+        ]
+      },
+      "youtube": {
+        "title": "Embedded YouTube videos",
+        "paragraphs": [
+          "The website is expected to include videos hosted on YouTube through embedded players on certain pages.",
+          "Loading these players may establish communications with Google and YouTube servers and may involve the use of cookies or other storage technologies. The information that may be collected will depend, among other factors, on the player configuration and the privacy options in use.",
+          "When this functionality is introduced, its configuration and player behaviour will be reviewed to determine what information is communicated to the provider, which technologies are used and whether prior user consent is required."
+        ]
+      },
+      "turnstile": {
+        "title": "Cloudflare Turnstile",
+        "paragraphs": [
+          "Bajo Vigilancia plans to use Cloudflare Turnstile to protect the future contact form and reduce automated submissions and abusive activity.",
+          "This service may process technical browser and connection signals to assess interactions with the form. Specific information about cookies, storage and technical data processed will be added once the service has been integrated and its behaviour has been checked.",
+          "The final integration and configuration of Turnstile will be documented in this policy before the form is put into operation."
+        ]
+      },
+      "emailServices": {
+        "title": "Email delivery services",
+        "paragraphs": [
+          "Bajo Vigilancia uses Resend through its server infrastructure to send emails related to application features, including contact form notifications.",
+          "Using an email provider, such as Resend, may involve processing the data required to deliver messages. This type of communication does not in itself mean that cookies are used in the user's browser.",
+          "The configuration of email services may be updated if the website's features or providers change. Information about the processing of personal data submitted through the form is also provided in the Privacy Policy."
+        ]
+      },
+      "browserManagement": {
+        "title": "Managing storage through your browser",
+        "paragraphs": [
+          "Users can view, block or delete cookies and other stored data through their browser's privacy and security settings.",
+          "Blocking or deleting certain items may affect the operation of some website features or integrated third-party services.",
+          "Managing cookies through the browser does not replace, where legally required, the information and consent mechanisms that must be provided on the website itself."
+        ]
+      },
+      "policyUpdates": {
+        "title": "Updates to this policy",
+        "paragraphs": [
+          "This Cookie Policy may be updated when services or technologies that use cookies or other mechanisms for storing and accessing information on users' devices are added, changed or removed.",
+          "Once new features have been integrated and the relevant technical review has been completed, the information about providers, purposes, technologies used and, where applicable, available consent management options will be updated."
+        ]
+      },
+      "contact": {
+        "title": "Contact",
+        "paragraphs": [
+          "For any questions about this Cookie Policy or the use of storage technologies on this website, you can contact Bajo Vigilancia through the contact channels that will be made available on the relevant page."
+        ]
+      }
+    }
+  },
+
+  "Privacy": {
+    "title": "Privacy Policy",
+    "introduction": "This Privacy Policy explains how personal data is processed when people visit the Bajo Vigilancia website or get in touch through its communication channels.",
+    "lastUpdated": "Last updated: December 2026.",
+    "sections": {
+      "controller": {
+        "title": "Data controller",
+        "paragraphs": [
+          "The controller of personal data collected through this website will be the owner of Bajo Vigilancia. The controller's identification details will be completed before this policy is finally published."
+        ],
+        "details": [
+          {
+            "label": "Controller",
+            "value": "To be confirmed"
+          },
+          {
+            "label": "Trade name",
+            "value": "Bajo Vigilancia"
+          },
+          {
+            "label": "Tax identification number",
+            "value": "To be confirmed"
+          },
+          {
+            "label": "Address",
+            "value": "To be confirmed"
+          },
+          {
+            "label": "Contact email",
+            "value": "To be confirmed"
+          }
+        ]
+      },
+      "dataCategories": {
+        "title": "Personal data processed",
+        "paragraphs": [
+          "The personal data processed will depend on how users interact with the website and on the features that are available.",
+          "Once the contact form is enabled, it may request the information necessary to handle an enquiry, such as a name, email address and message. The final fields will be determined when the form is implemented.",
+          "During browsing, hosting, infrastructure, content delivery and security providers may process technical data required to deliver and protect their services, such as IP addresses, browser information, connection data and technical security logs.",
+          "When multimedia content or external services are integrated, their providers may receive technical connection and browser data required to deliver that content or provide their services.",
+          "Users are advised not to include particularly sensitive information or personal data relating to third parties that is not necessary to handle their enquiry."
+        ]
+      },
+      "purposes": {
+        "title": "Purposes of processing",
+        "paragraphs": [
+          "Personal data may be processed for the following purposes, depending on the interaction and the features available:",
+          "Receiving, managing and responding to enquiries, information requests and messages submitted through the available contact channels.",
+          "Maintaining the communications required to assess potential collaborations, commissions or professional relationships requested by interested individuals.",
+          "Managing, where applicable, preliminary steps towards providing services and any professional or contractual relationships that may be established.",
+          "Ensuring the security, availability and integrity of the website, and preventing automated submissions, abuse and malicious activity.",
+          "Correctly delivering content, images and other resources integrated into the website pages.",
+          "Meeting the legal obligations applicable to the data controller."
+        ]
+      },
+      "legalBasis": {
+        "title": "Legal basis for processing",
+        "paragraphs": [
+          "The legal basis will depend on the specific purpose for which the data is processed and the relationship with the data subject.",
+          "Handling enquiries and requests: where a communication relates to the possible engagement of services, processing may be necessary to take steps at the request of the data subject prior to entering into a contract, under Article 6(1)(b) GDPR. For other enquiries, the legitimate interest in handling and responding to communications received may apply under Article 6(1)(f) GDPR, where appropriate.",
+          "Professional and contractual relationships: where a service relationship is established, necessary data may be processed to perform the contract or take pre-contractual steps requested by the data subject, and to meet the relevant legal obligations.",
+          "Security and abuse prevention: processing technical data required to protect the website and its features may be based on the legitimate interest in maintaining the security, availability and integrity of the services, under Article 6(1)(f) GDPR.",
+          "Legal obligations: where necessary, certain data may be processed to comply with legal obligations applicable to the controller, under Article 6(1)(c) GDPR.",
+          "Where a feature requires the user's consent, that consent will be requested specifically before the relevant processing takes place. Consent may be withdrawn at any time, without affecting the lawfulness of processing carried out before withdrawal."
+        ]
+      },
+      "mandatoryData": {
+        "title": "Whether providing data is mandatory",
+        "paragraphs": [
+          "When the contact form is enabled, the fields necessary to receive and handle an enquiry will be identified. Failure to provide essential information may prevent the form from being submitted or the request from being answered.",
+          "Any additional information that is not necessary to handle the enquiry will be optional.",
+          "Submitting an enquiry does not require the parties to enter into a contractual relationship and does not automatically add the interested person to a marketing mailing list."
+        ]
+      },
+      "recipients": {
+        "title": "Service providers and recipients",
+        "paragraphs": [
+          "Technology providers may be involved in delivering and maintaining the website, including providers that host content, deliver resources, provide infrastructure or help protect available features.",
+          "Bajo Vigilancia does not sell or trade users' personal data. Data may be disclosed to providers where necessary to deliver the relevant services, comply with legal obligations or respond to requests from competent authorities.",
+          "Cloudinary: used to host, manage and deliver images displayed on the website. Its involvement may entail processing technical data required to deliver the requested resources.",
+          "Infrastructure and hosting: providers involved in hosting, operating and securing the website infrastructure may process technical connection data and logs required to deliver and protect their services. The specific providers and functions will be identified following a review of the deployed infrastructure.",
+          "Cloudflare Turnstile: planned for the future contact form to help prevent automated submissions and abusive activity. Its involvement and the data processed will be documented once the service is integrated.",
+          "YouTube: videos may be embedded through integrated players in the future. If this feature is implemented, the provider may receive technical connection and browser data according to the player configuration and its own policies.",
+          "Email services: the Bajo Vigilancia backend has an email-sending integration used by application features. Reusing it to handle contact form notifications is under consideration. The specific provider and its role in this processing will be identified once the implementation has been decided.",
+          "The final list of providers, their roles and the applicable conditions will be completed once the relevant features have been implemented and reviewed."
+        ]
+      },
+      "internationalTransfers": {
+        "title": "International data transfers",
+        "paragraphs": [
+          "Some technology providers may be established outside the European Economic Area or use infrastructure located in third countries. Providing their services could involve international transfers of personal data.",
+          "Where international transfers take place, they must comply with GDPR requirements and rely on an adequacy decision or on the safeguards and mechanisms provided for by law in each case.",
+          "The providers making transfers, destination countries and applicable safeguards will be identified once the services used on the deployed website have been confirmed."
+        ]
+      },
+      "retention": {
+        "title": "Data retention",
+        "paragraphs": [
+          "Personal data will be retained for as long as necessary to handle the enquiry or request for which it was collected.",
+          "Where data relates to a potential collaboration or provision of services, it may be retained while the communications and steps required to assess or manage that relationship are ongoing.",
+          "Once the purpose for which the data was collected has ended, the data will be deleted when no longer necessary, unless it must be retained to meet legal obligations or to establish, exercise or defend legal claims. Where applicable, it will be restricted for the legally required periods.",
+          "Technical logs and data processed by external providers will be retained in accordance with the periods and conditions established for each service."
+        ]
+      },
+      "rights": {
+        "title": "Rights of data subjects",
+        "paragraphs": [
+          "Individuals whose personal data is processed may exercise the following rights, where the legal requirements are met:",
+          "Access their personal data and obtain information about its processing.",
+          "Request the rectification of inaccurate or incomplete data.",
+          "Request the erasure of their data where legally applicable.",
+          "Request restriction of processing in the circumstances provided for by law.",
+          "Object to processing where permitted by applicable law.",
+          "Request data portability where applicable.",
+          "Withdraw consent where processing is based on consent, without affecting the lawfulness of processing carried out before withdrawal.",
+          "To exercise these rights, a request may be sent to the data controller using the contact details that will be provided in this policy. Where identity verification is necessary, proportionate and appropriate additional information may be requested.",
+          "Individuals may also lodge a complaint with the Spanish Data Protection Agency if they believe that the processing of their personal data does not comply with applicable law."
+        ]
+      },
+      "security": {
+        "title": "Data security",
+        "paragraphs": [
+          "The controller will implement appropriate technical and organisational measures to protect personal data against loss, alteration, unauthorised access or improper processing, taking into account the nature of the data, the risks of processing and the characteristics of the services used.",
+          "No information transmission or storage system can guarantee absolute security. Nevertheless, reasonable measures will be applied to preserve the confidentiality, integrity and availability of information."
+        ]
+      },
+      "cookies": {
+        "title": "Cookies and similar technologies",
+        "paragraphs": [
+          "The website may use cookies and other technologies to store and access information on users' devices, both first-party and through integrated external services.",
+          "Information about the technologies used, their purposes and the available management options is provided in the dedicated policy."
+        ],
+        "linkBefore": "Further information is available in the",
+        "linkText": "Cookie Policy"
+      },
+      "updates": {
+        "title": "Updates to this policy",
+        "paragraphs": [
+          "This Privacy Policy may be updated to reflect legal, technical or service-related changes affecting the website.",
+          "When new features or providers involving the processing of personal data are introduced, the relevant information will be reviewed to keep it clear and up to date."
+        ]
+      },
+      "contact": {
+        "title": "Contact",
+        "paragraphs": [
+          "For any questions about this Privacy Policy or the processing of personal data, you can contact the controller through the channels made available by Bajo Vigilancia."
+        ],
+        "linkBefore": "Once available, you will also be able to use the",
+        "linkText": "contact page"
+      }
+    }
+  },
+
+  "Faq": {
+    "eyebrow": "Frequently asked questions",
+    "title": "FAQ",
+    "introduction": "A space to answer questions about Bajo Vigilancia, our services and the way we work.",
+    "status": "Coming soon",
+    "comingSoon": "We're working on the answers.",
+    "description": "We're shaping this section to bring together useful information about our services, processes and collaborations. In the meantime, you can get in touch with us directly.",
+    "contactPrompt": "Have a question?",
+    "contactLink": "Let's talk"
+  },
+
+  "Contact": {
+    "eyebrow": "Contact / New projects",
+    "titleLine1": "GOT SOMETHING",
+    "titleLine2": "IN MIND?",
+    "titleAccent": "LET'S TALK.",
+    "introduction": "Tell us what you're imagining, what you need or what kind of project you'd like to bring to life. We'll review your proposal and find the best way to shape it.",
+    "introEyebrow": "Let's talk about your project",
+    "introTitle": "Every project starts with a conversation.",
+    "introDescription": "We work on creative and digital projects from a multidisciplinary perspective. If you have an idea, a need or a collaboration proposal, this is the place to start.",
+    "areasTitle": "Areas of work",
+    "areas": ["Music and sound", "Design", "Web development", "Audiovisual production"],
+    "faqTitle": "Have questions?",
+    "faqLink": "Browse frequently asked questions",
+    "formEyebrow": "Contact form",
+    "formTitle": "Tell us.",
+    "formDescription": "We'd love to hear about your project.",
+    "requiredFields": "* Required fields",
+    "honeypotLabel": "Leave this field empty",
+    "formSending": "Sending message...",
+    "formSuccess": "Your message has been sent successfully. Thank you for reaching out!",
+    "formError": "We couldn't send your message. Please try again later.",
+    "fields": {
+      "name": "Name",
+      "namePlaceholder": "Your name",
+      "email": "Email",
+      "emailPlaceholder": "email@example.com",
+      "subject": "Reason for contacting us",
+      "subjectPlaceholder": "Select an option",
+      "message": "Message",
+      "messagePlaceholder": "Tell us a little about your idea, project or enquiry..."
+    },
+    "reasons": {
+      "music": "Music and sound production",
+      "design": "Graphic design and visual identity",
+      "web": "Web design and development",
+      "audiovisual": "Audiovisual production",
+      "collaboration": "Professional enquiry or collaboration",
+      "other": "Other enquiry"
+    },
+    "privacy": {
+      "beforeLink": "I have read the",
+      "link": "Privacy Policy",
+      "afterLink": "and understand how my data will be processed to handle my enquiry."
+    },
+    "submit": "Send message"
+  }
+}

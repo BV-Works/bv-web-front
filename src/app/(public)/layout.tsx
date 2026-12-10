@@ -1,5 +1,17 @@
-import { PublicShell } from '@/components/layout/public-shell';
+import { NextIntlClientProvider } from 'next-intl';
+import { getLocale, getMessages } from 'next-intl/server';
 
-export default function PublicLayout({ children }: { children: React.ReactNode }) {
-  return <PublicShell variant="corporate">{children}</PublicShell>;
-}
+export default async function PublicLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
+  const locale = await getLocale();
+  const messages = await getMessages();
+
+  return (
+    <NextIntlClientProvider locale={locale} messages={messages}>
+      {children}
+    </NextIntlClientProvider>
+  );
+} 

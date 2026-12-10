@@ -5,26 +5,28 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { cn } from '@/lib/utils/utils';
 import { DecorativeCorners } from './decorative-corners';
+import { useTranslations } from 'next-intl';
 
 const NAV_LINKS = [
-  { label: 'HOME', href: '/' },
-  // { label: 'SERVICIOS', href: '/services' },
-  { label: 'TEAM', href: '/team' },
-  { label: 'ARTISTS', href: '/artists' },
-  // { label: 'CONTACTO', href: '/contact' },
-  // { label: 'FAQ', href: '/faq' },
+  { key: 'home', href: '/' },
+  // { key: 'services', href: '/services' },
+  { key: 'team', href: '/team' },
+  { key: 'artists', href: '/artists' },
+  // { key: 'contact', href: '/contact' },
+  // { key: 'faq', href: '/faq' },
 ];
 
 const SERVICE_LINKS = [
-  { label: 'MEZCLA', href: '/services#mix' },
-  { label: 'MASTERING', href: '/services#master' },
-  { label: 'ESTUDIO', href: '/services#studio' },
-  { label: 'DISEÑO', href: '/services#design' },
+  { key: 'mix', href: '/services#mix' },
+  { key: 'mastering', href: '/services#master' },
+  { key: 'studio', href: '/services#studio' },
+  { key: 'design', href: '/services#design' },
 ];
 
 export function PublicHeader() {
   const [open, setOpen] = useState(false);
   const pathname = usePathname();
+  const t = useTranslations('Navigation');
 
   useEffect(() => {
     const onResize = () => {
@@ -32,6 +34,18 @@ export function PublicHeader() {
     };
     window.addEventListener('resize', onResize);
     return () => window.removeEventListener('resize', onResize);
+  }, []);
+
+  useEffect(() => {
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        setOpen(false);
+      }
+    };
+
+    window.addEventListener('keydown', onKeyDown);
+
+    return () => window.removeEventListener('keydown', onKeyDown);
   }, []);
 
   return (
@@ -44,31 +58,34 @@ export function PublicHeader() {
       {/* MOBILE TOGGLE */}
       <button
         type="button"
-        aria-label="Abrir navegación"
+        aria-label={t('openMenu')}
+        aria-expanded={open}
+        aria-controls="public-navigation"
         onClick={() => setOpen(true)}
         className={cn(
           'cursor-pointer border-none bg-transparent px-4 text-3xl text-foreground md:hidden',
           open && 'hidden'
         )}
-
-        // color-paper-translucent
       >
-        ☰
+        <span aria-hidden="true">☰</span>
       </button>
 
       <button
         type="button"
-        aria-label="Cerrar navegación"
+        aria-label={t('closeMenu')}
+        aria-expanded={open}
+        aria-controls="public-navigation"
         onClick={() => setOpen(false)}
         className={cn(
           'absolute right-4 top-6 z-30 cursor-pointer border-none bg-transparent text-3xl text-foreground md:hidden',
           open ? 'block' : 'hidden'
         )}
       >
-        ✕
+        <span aria-hidden="true">✕</span>
       </button>
 
       {/* MOBILE OVERLAY */}
+
       <div
         aria-hidden="true"
         onClick={() => setOpen(false)}
@@ -80,6 +97,8 @@ export function PublicHeader() {
 
       {/* NAV */}
       <nav
+        id="public-navigation"
+        aria-label={t('mainNavigation')}
         className={cn(
           'z-30 md:block',
           'max-md:absolute max-md:right-3 max-md:top-12 max-md:w-[200px]',
@@ -88,21 +107,22 @@ export function PublicHeader() {
       >
         <ul className="m-0 pr-4 flex list-none flex-col gap-2 p-0">
           {NAV_LINKS.map((item) => (
-            <div key={item.href} className="mt-6 pr-2 group text-right">
+            <li key={item.href} className="mt-6 pr-2 group text-right">
               <Link
                 href={item.href}
+                aria-current={pathname === item.href ? 'page' : undefined}
                 className={cn(
                   'block font-display text-3xl font-extrabold leading-none transition-colors hover:text-primary',
                   pathname === item.href && 'text-primary'
                 )}
                 onClick={() => setOpen(false)}
               >
-                {item.label}
+                {t(item.key)}
               </Link>
 
               {/* SUBMENU SOLO SERVICES */}
               {item.href === '/services' && (
-                <div
+                <ul
                   className={cn(
                     // base hidden desktop
                     'hidden flex-col text-right transition-all duration-300 ease-out',
@@ -113,29 +133,31 @@ export function PublicHeader() {
                   )}
                 >
                   {SERVICE_LINKS.map((s) => (
-                    <Link
-                      key={s.href}
-                      href={s.href}
-                      className="block pt-6 font-display font-extrabold text-xl text-foreground/70 hover:text-primary"
-                      onClick={() => setOpen(false)}
-                    >
-                      {s.label}
-                    </Link>
+                    <li key={s.href}>
+                      <Link
+                        href={s.href}
+                        className="block pt-6 font-display font-extrabold text-xl text-foreground/70 hover:text-primary"
+                        onClick={() => setOpen(false)}
+                      >
+                        {t(`submenu.${s.key}`)}
+                      </Link>
+                    </li>
                   ))}
-                </div>
+                </ul>
               )}
-            </div>
+            </li>
           ))}
 
-          <div className="mt-6 mb-4 pr-2 group text-right">
+          <li className="mt-6 mb-4 pr-2 text-right">
             <Link
               href="/login"
+              aria-current={pathname === '/login' ? 'page' : undefined}
               className="block font-display text-3xl font-extrabold leading-none transition-colors hover:text-primary"
               onClick={() => setOpen(false)}
             >
-              LOGIN
+              {t('login')}
             </Link>
-          </div>
+          </li>
         </ul>
       </nav>
     </header>
