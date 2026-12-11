@@ -1,6 +1,7 @@
 'use client';
 
-import Link from 'next/link';
+import { Link } from '@/i18n/navigation';
+import { LocaleSwitcher } from './locale-switcher';
 import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils/utils';
 import { Key, LogOut } from 'lucide-react';
@@ -27,9 +28,13 @@ export function SidebarContent({
   return (
     <div className="flex h-full flex-col">
       <div className="border-b p-4">
-        <Link href="/" className="text-lg font-semibold">
-          Bajo Vigilancia
-        </Link>
+        <div className="flex items-center justify-between gap-3">
+          <Link href="/" className="text-lg font-semibold">
+            Bajo Vigilancia
+          </Link>
+
+          <LocaleSwitcher />
+        </div>
       </div>
 
       <nav className="flex-1 space-y-1 p-4">
