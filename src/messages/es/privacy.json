@@ -1,0 +1,154 @@
+{
+  "Privacy": {
+    "title": "Política de privacidad",
+    "introduction": "Esta Política de Privacidad informa sobre cómo se tratan los datos personales de las personas que visitan el sitio web de Bajo Vigilancia o se ponen en contacto a través de sus canales de comunicación.",
+    "lastUpdated": "Última actualización: diciembre de 2026.",
+    "sections": {
+      "controller": {
+        "title": "Responsable del tratamiento",
+        "paragraphs": [
+          "El responsable del tratamiento de los datos personales recogidos a través de este sitio web será el titular de Bajo Vigilancia, cuyos datos identificativos se completarán antes de la publicación definitiva de esta política."
+        ],
+        "details": [
+          {
+            "label": "Responsable",
+            "value": "Pendiente de confirmar"
+          },
+          {
+            "label": "Nombre comercial",
+            "value": "Bajo Vigilancia"
+          },
+          {
+            "label": "NIF",
+            "value": "Pendiente de confirmar"
+          },
+          {
+            "label": "Domicilio",
+            "value": "Pendiente de confirmar"
+          },
+          {
+            "label": "Correo electrónico de contacto",
+            "value": "Pendiente de confirmar"
+          }
+        ]
+      },
+      "dataCategories": {
+        "title": "Datos personales tratados",
+        "paragraphs": [
+          "Los datos personales tratados dependerán de la forma en que la persona usuaria interactúe con el sitio web y de las funcionalidades que se encuentren habilitadas.",
+          "Cuando se habilite el formulario de contacto, podrán solicitarse los datos que resulten necesarios para gestionar la consulta, como el nombre, la dirección de correo electrónico y el contenido del mensaje. Los campos definitivos se determinarán al implementar el formulario.",
+          "Durante la navegación, los proveedores de alojamiento, infraestructura, distribución de contenidos y seguridad pueden tratar datos técnicos necesarios para prestar y proteger sus servicios, como la dirección IP, información del navegador, datos de conexión y registros técnicos.",
+          "Cuando se incorporen contenidos multimedia o servicios externos, sus respectivos proveedores podrán recibir datos técnicos de la conexión y del navegador necesarios para entregar dichos contenidos o prestar sus servicios.",
+          "Se recomienda no incluir en las comunicaciones información especialmente sensible ni datos personales de terceras personas que no sean necesarios para atender la consulta."
+        ]
+      },
+      "purposes": {
+        "title": "Finalidades del tratamiento",
+        "paragraphs": [
+          "Los datos personales podrán tratarse para las siguientes finalidades, según la interacción realizada y las funcionalidades disponibles:",
+          "Recibir, gestionar y responder consultas, solicitudes de información y mensajes enviados a través de los canales de contacto.",
+          "Mantener las comunicaciones necesarias para valorar posibles colaboraciones, encargos o relaciones profesionales solicitadas por las personas interesadas.",
+          "Gestionar, cuando corresponda, las actuaciones previas a la prestación de servicios y las relaciones profesionales o contractuales que puedan establecerse.",
+          "Garantizar la seguridad, disponibilidad e integridad del sitio web, así como prevenir envíos automatizados, abusos y actividad maliciosa.",
+          "Proporcionar correctamente los contenidos, imágenes y otros recursos integrados en las páginas del sitio web.",
+          "Atender las obligaciones legales que resulten aplicables al responsable del tratamiento."
+        ]
+      },
+      "legalBasis": {
+        "title": "Base jurídica del tratamiento",
+        "paragraphs": [
+          "La base jurídica dependerá de la finalidad concreta para la que se traten los datos y de la relación existente con la persona interesada.",
+          "Gestión de consultas y solicitudes: cuando la comunicación esté relacionada con la posible contratación de servicios, el tratamiento podrá ser necesario para aplicar medidas precontractuales a petición de la persona interesada, conforme al artículo 6.1.b del RGPD. Para otras consultas, podrá resultar aplicable el interés legítimo de atender y gestionar las comunicaciones recibidas, conforme al artículo 6.1.f del RGPD, cuando proceda.",
+          "Relaciones profesionales y contractuales: cuando se establezca una relación de prestación de servicios, los datos necesarios podrán tratarse para ejecutar el contrato o aplicar medidas precontractuales solicitadas por la persona interesada, así como para cumplir las obligaciones legales correspondientes.",
+          "Seguridad y prevención de abusos: el tratamiento de datos técnicos necesario para proteger el sitio web y sus funcionalidades podrá basarse en el interés legítimo de mantener la seguridad, disponibilidad e integridad de los servicios, conforme al artículo 6.1.f del RGPD.",
+          "Obligaciones legales: cuando resulte necesario, determinados datos podrán tratarse para cumplir obligaciones legales aplicables al responsable, conforme al artículo 6.1.c del RGPD.",
+          "Cuando alguna funcionalidad requiera el consentimiento de la persona usuaria, este se solicitará de forma específica antes de realizar el tratamiento correspondiente. El consentimiento podrá retirarse en cualquier momento, sin que ello afecte a la licitud del tratamiento realizado previamente."
+        ]
+      },
+      "mandatoryData": {
+        "title": "Carácter obligatorio de los datos",
+        "paragraphs": [
+          "Cuando se habilite el formulario de contacto, se identificarán los campos necesarios para poder recibir y gestionar una consulta. La falta de los datos imprescindibles podrá impedir el envío del formulario o la respuesta a la solicitud.",
+          "La información adicional que no sea necesaria para gestionar la consulta tendrá carácter voluntario.",
+          "El envío de una consulta no obliga a establecer una relación contractual ni implica la incorporación automática de la persona interesada a una lista de comunicaciones comerciales."
+        ]
+      },
+      "recipients": {
+        "title": "Proveedores y destinatarios de los datos",
+        "paragraphs": [
+          "Para prestar y mantener los servicios del sitio web pueden intervenir proveedores tecnológicos que alojan contenidos, distribuyen recursos, proporcionan infraestructura o contribuyen a proteger las funcionalidades disponibles.",
+          "Bajo Vigilancia no vende ni comercializa los datos personales de las personas usuarias. Los datos podrán comunicarse a proveedores cuando sea necesario para prestar los servicios correspondientes, cumplir obligaciones legales o atender solicitudes de autoridades competentes.",
+          "Cloudinary: se utiliza para alojar, gestionar y distribuir imágenes que se muestran en el sitio web. Su intervención puede implicar el tratamiento de datos técnicos necesarios para entregar los recursos solicitados.",
+          "Infraestructura y alojamiento: los proveedores que intervengan en el alojamiento, funcionamiento y seguridad de la infraestructura del sitio web podrán tratar datos técnicos de conexión y registros necesarios para prestar y proteger sus servicios. Los proveedores y funciones concretos se detallarán tras la revisión de la infraestructura publicada.",
+          "Cloudflare Turnstile: está prevista su incorporación para proteger el futuro formulario de contacto frente a envíos automatizados y actividad abusiva. Su intervención y los datos tratados se documentarán cuando se integre el servicio.",
+          "YouTube: está prevista la posible incorporación de vídeos mediante reproductores integrados. Si se implementa esta funcionalidad, el proveedor podrá recibir datos técnicos de conexión y del navegador conforme a su configuración y a sus propias políticas.",
+          "Servicios de correo electrónico: el backend de Bajo Vigilancia dispone de una integración de envío de correos utilizada en funcionalidades de la aplicación. Su posible reutilización para gestionar las notificaciones del formulario de contacto está pendiente de decisión. El proveedor concreto y su función en este tratamiento se identificarán cuando se defina la implementación.",
+          "La relación definitiva de proveedores, sus funciones y las condiciones aplicables se completará cuando se hayan implementado y revisado las funcionalidades correspondientes."
+        ]
+      },
+      "internationalTransfers": {
+        "title": "Transferencias internacionales de datos",
+        "paragraphs": [
+          "Algunos proveedores tecnológicos pueden estar establecidos fuera del Espacio Económico Europeo o utilizar infraestructuras situadas en terceros países. La prestación de sus servicios podría implicar transferencias internacionales de datos personales.",
+          "Cuando se produzcan transferencias internacionales, deberán realizarse conforme a los requisitos del RGPD y contar con una decisión de adecuación o con las garantías y mecanismos legalmente previstos para cada caso.",
+          "La identificación de los proveedores que realicen transferencias, los países de destino y las garantías aplicables se completará tras confirmar los servicios utilizados en la versión publicada del sitio web."
+        ]
+      },
+      "retention": {
+        "title": "Conservación de los datos",
+        "paragraphs": [
+          "Los datos personales se conservarán durante el tiempo necesario para atender la consulta o solicitud que haya motivado su recogida.",
+          "Cuando los datos estén relacionados con una posible colaboración o prestación de servicios, podrán conservarse mientras se desarrollen las comunicaciones y actuaciones necesarias para valorar o gestionar esa relación.",
+          "Una vez finalizada la finalidad para la que se recogieron, los datos se suprimirán cuando dejen de ser necesarios, salvo que deban conservarse para cumplir obligaciones legales o para la formulación, el ejercicio o la defensa de reclamaciones. Cuando proceda, permanecerán bloqueados durante los plazos legalmente aplicables.",
+          "Los registros técnicos y los datos tratados por proveedores externos se conservarán conforme a los plazos y condiciones establecidos para cada servicio."
+        ]
+      },
+      "rights": {
+        "title": "Derechos de las personas interesadas",
+        "paragraphs": [
+          "Las personas cuyos datos personales sean tratados pueden ejercer, cuando se cumplan los requisitos legales, los siguientes derechos:",
+          "Acceder a sus datos personales y obtener información sobre su tratamiento.",
+          "Solicitar la rectificación de los datos inexactos o incompletos.",
+          "Solicitar la supresión de sus datos cuando corresponda legalmente.",
+          "Solicitar la limitación del tratamiento en los supuestos previstos por la normativa.",
+          "Oponerse al tratamiento cuando la normativa lo permita.",
+          "Solicitar la portabilidad de los datos cuando resulte aplicable.",
+          "Retirar el consentimiento cuando el tratamiento se base en él, sin que ello afecte a la licitud del tratamiento realizado con anterioridad a su retirada.",
+          "Para ejercer estos derechos, podrá enviarse una solicitud al responsable del tratamiento a través de los datos de contacto que se facilitarán en esta política. Cuando sea necesario verificar la identidad de la persona solicitante, podrá pedirse información adicional proporcionada y adecuada a tal fin.",
+          "También se puede presentar una reclamación ante la Agencia Española de Protección de Datos si se considera que el tratamiento de los datos personales no se ajusta a la normativa aplicable."
+        ]
+      },
+      "security": {
+        "title": "Seguridad de los datos",
+        "paragraphs": [
+          "El responsable adoptará medidas técnicas y organizativas apropiadas para proteger los datos personales frente a su pérdida, alteración, acceso no autorizado o tratamiento indebido, teniendo en cuenta la naturaleza de los datos, los riesgos del tratamiento y las características de los servicios utilizados.",
+          "Ningún sistema de transmisión o almacenamiento de información puede garantizar una seguridad absoluta. No obstante, se aplicarán medidas razonables para preservar la confidencialidad, integridad y disponibilidad de la información."
+        ]
+      },
+      "cookies": {
+        "title": "Cookies y tecnologías similares",
+        "paragraphs": [
+          "El sitio web puede utilizar cookies y otras tecnologías de almacenamiento y acceso a información en el dispositivo de la persona usuaria, tanto propias como de servicios externos integrados.",
+          "La información sobre las tecnologías utilizadas, sus finalidades y las opciones de gestión disponibles se recoge en la política específica."
+        ],
+        "linkBefore": "Puedes consultar más información en la",
+        "linkText": "Política de Cookies"
+      },
+      "updates": {
+        "title": "Actualización de esta política",
+        "paragraphs": [
+          "Esta Política de Privacidad podrá actualizarse para reflejar cambios normativos, técnicos o en los servicios utilizados por el sitio web.",
+          "Cuando se incorporen nuevas funcionalidades o proveedores que impliquen tratamientos de datos personales, se revisará la información correspondiente para mantenerla clara y actualizada."
+        ]
+      },
+      "contact": {
+        "title": "Contacto",
+        "paragraphs": [
+          "Para cualquier cuestión relacionada con esta Política de Privacidad o con el tratamiento de datos personales, puedes ponerte en contacto con el responsable a través de los canales habilitados por Bajo Vigilancia."
+        ],
+        "linkBefore": "Cuando esté disponible, también podrás utilizar la página de",
+        "linkText": "contacto"
+      }
+    }
+  }
+}

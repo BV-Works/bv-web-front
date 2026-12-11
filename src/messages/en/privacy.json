@@ -1,0 +1,154 @@
+{
+  "Privacy": {
+    "title": "Privacy Policy",
+    "introduction": "This Privacy Policy explains how personal data is processed when people visit the Bajo Vigilancia website or get in touch through its communication channels.",
+    "lastUpdated": "Last updated: December 2026.",
+    "sections": {
+      "controller": {
+        "title": "Data controller",
+        "paragraphs": [
+          "The controller of personal data collected through this website will be the owner of Bajo Vigilancia. The controller's identification details will be completed before this policy is finally published."
+        ],
+        "details": [
+          {
+            "label": "Controller",
+            "value": "To be confirmed"
+          },
+          {
+            "label": "Trade name",
+            "value": "Bajo Vigilancia"
+          },
+          {
+            "label": "Tax identification number",
+            "value": "To be confirmed"
+          },
+          {
+            "label": "Address",
+            "value": "To be confirmed"
+          },
+          {
+            "label": "Contact email",
+            "value": "To be confirmed"
+          }
+        ]
+      },
+      "dataCategories": {
+        "title": "Personal data processed",
+        "paragraphs": [
+          "The personal data processed will depend on how users interact with the website and on the features that are available.",
+          "Once the contact form is enabled, it may request the information necessary to handle an enquiry, such as a name, email address and message. The final fields will be determined when the form is implemented.",
+          "During browsing, hosting, infrastructure, content delivery and security providers may process technical data required to deliver and protect their services, such as IP addresses, browser information, connection data and technical security logs.",
+          "When multimedia content or external services are integrated, their providers may receive technical connection and browser data required to deliver that content or provide their services.",
+          "Users are advised not to include particularly sensitive information or personal data relating to third parties that is not necessary to handle their enquiry."
+        ]
+      },
+      "purposes": {
+        "title": "Purposes of processing",
+        "paragraphs": [
+          "Personal data may be processed for the following purposes, depending on the interaction and the features available:",
+          "Receiving, managing and responding to enquiries, information requests and messages submitted through the available contact channels.",
+          "Maintaining the communications required to assess potential collaborations, commissions or professional relationships requested by interested individuals.",
+          "Managing, where applicable, preliminary steps towards providing services and any professional or contractual relationships that may be established.",
+          "Ensuring the security, availability and integrity of the website, and preventing automated submissions, abuse and malicious activity.",
+          "Correctly delivering content, images and other resources integrated into the website pages.",
+          "Meeting the legal obligations applicable to the data controller."
+        ]
+      },
+      "legalBasis": {
+        "title": "Legal basis for processing",
+        "paragraphs": [
+          "The legal basis will depend on the specific purpose for which the data is processed and the relationship with the data subject.",
+          "Handling enquiries and requests: where a communication relates to the possible engagement of services, processing may be necessary to take steps at the request of the data subject prior to entering into a contract, under Article 6(1)(b) GDPR. For other enquiries, the legitimate interest in handling and responding to communications received may apply under Article 6(1)(f) GDPR, where appropriate.",
+          "Professional and contractual relationships: where a service relationship is established, necessary data may be processed to perform the contract or take pre-contractual steps requested by the data subject, and to meet the relevant legal obligations.",
+          "Security and abuse prevention: processing technical data required to protect the website and its features may be based on the legitimate interest in maintaining the security, availability and integrity of the services, under Article 6(1)(f) GDPR.",
+          "Legal obligations: where necessary, certain data may be processed to comply with legal obligations applicable to the controller, under Article 6(1)(c) GDPR.",
+          "Where a feature requires the user's consent, that consent will be requested specifically before the relevant processing takes place. Consent may be withdrawn at any time, without affecting the lawfulness of processing carried out before withdrawal."
+        ]
+      },
+      "mandatoryData": {
+        "title": "Whether providing data is mandatory",
+        "paragraphs": [
+          "When the contact form is enabled, the fields necessary to receive and handle an enquiry will be identified. Failure to provide essential information may prevent the form from being submitted or the request from being answered.",
+          "Any additional information that is not necessary to handle the enquiry will be optional.",
+          "Submitting an enquiry does not require the parties to enter into a contractual relationship and does not automatically add the interested person to a marketing mailing list."
+        ]
+      },
+      "recipients": {
+        "title": "Service providers and recipients",
+        "paragraphs": [
+          "Technology providers may be involved in delivering and maintaining the website, including providers that host content, deliver resources, provide infrastructure or help protect available features.",
+          "Bajo Vigilancia does not sell or trade users' personal data. Data may be disclosed to providers where necessary to deliver the relevant services, comply with legal obligations or respond to requests from competent authorities.",
+          "Cloudinary: used to host, manage and deliver images displayed on the website. Its involvement may entail processing technical data required to deliver the requested resources.",
+          "Infrastructure and hosting: providers involved in hosting, operating and securing the website infrastructure may process technical connection data and logs required to deliver and protect their services. The specific providers and functions will be identified following a review of the deployed infrastructure.",
+          "Cloudflare Turnstile: planned for the future contact form to help prevent automated submissions and abusive activity. Its involvement and the data processed will be documented once the service is integrated.",
+          "YouTube: videos may be embedded through integrated players in the future. If this feature is implemented, the provider may receive technical connection and browser data according to the player configuration and its own policies.",
+          "Email services: the Bajo Vigilancia backend has an email-sending integration used by application features. Reusing it to handle contact form notifications is under consideration. The specific provider and its role in this processing will be identified once the implementation has been decided.",
+          "The final list of providers, their roles and the applicable conditions will be completed once the relevant features have been implemented and reviewed."
+        ]
+      },
+      "internationalTransfers": {
+        "title": "International data transfers",
+        "paragraphs": [
+          "Some technology providers may be established outside the European Economic Area or use infrastructure located in third countries. Providing their services could involve international transfers of personal data.",
+          "Where international transfers take place, they must comply with GDPR requirements and rely on an adequacy decision or on the safeguards and mechanisms provided for by law in each case.",
+          "The providers making transfers, destination countries and applicable safeguards will be identified once the services used on the deployed website have been confirmed."
+        ]
+      },
+      "retention": {
+        "title": "Data retention",
+        "paragraphs": [
+          "Personal data will be retained for as long as necessary to handle the enquiry or request for which it was collected.",
+          "Where data relates to a potential collaboration or provision of services, it may be retained while the communications and steps required to assess or manage that relationship are ongoing.",
+          "Once the purpose for which the data was collected has ended, the data will be deleted when no longer necessary, unless it must be retained to meet legal obligations or to establish, exercise or defend legal claims. Where applicable, it will be restricted for the legally required periods.",
+          "Technical logs and data processed by external providers will be retained in accordance with the periods and conditions established for each service."
+        ]
+      },
+      "rights": {
+        "title": "Rights of data subjects",
+        "paragraphs": [
+          "Individuals whose personal data is processed may exercise the following rights, where the legal requirements are met:",
+          "Access their personal data and obtain information about its processing.",
+          "Request the rectification of inaccurate or incomplete data.",
+          "Request the erasure of their data where legally applicable.",
+          "Request restriction of processing in the circumstances provided for by law.",
+          "Object to processing where permitted by applicable law.",
+          "Request data portability where applicable.",
+          "Withdraw consent where processing is based on consent, without affecting the lawfulness of processing carried out before withdrawal.",
+          "To exercise these rights, a request may be sent to the data controller using the contact details that will be provided in this policy. Where identity verification is necessary, proportionate and appropriate additional information may be requested.",
+          "Individuals may also lodge a complaint with the Spanish Data Protection Agency if they believe that the processing of their personal data does not comply with applicable law."
+        ]
+      },
+      "security": {
+        "title": "Data security",
+        "paragraphs": [
+          "The controller will implement appropriate technical and organisational measures to protect personal data against loss, alteration, unauthorised access or improper processing, taking into account the nature of the data, the risks of processing and the characteristics of the services used.",
+          "No information transmission or storage system can guarantee absolute security. Nevertheless, reasonable measures will be applied to preserve the confidentiality, integrity and availability of information."
+        ]
+      },
+      "cookies": {
+        "title": "Cookies and similar technologies",
+        "paragraphs": [
+          "The website may use cookies and other technologies to store and access information on users' devices, both first-party and through integrated external services.",
+          "Information about the technologies used, their purposes and the available management options is provided in the dedicated policy."
+        ],
+        "linkBefore": "Further information is available in the",
+        "linkText": "Cookie Policy"
+      },
+      "updates": {
+        "title": "Updates to this policy",
+        "paragraphs": [
+          "This Privacy Policy may be updated to reflect legal, technical or service-related changes affecting the website.",
+          "When new features or providers involving the processing of personal data are introduced, the relevant information will be reviewed to keep it clear and up to date."
+        ]
+      },
+      "contact": {
+        "title": "Contact",
+        "paragraphs": [
+          "For any questions about this Privacy Policy or the processing of personal data, you can contact the controller through the channels made available by Bajo Vigilancia."
+        ],
+        "linkBefore": "Once available, you will also be able to use the",
+        "linkText": "contact page"
+      }
+    }
+  }
+}

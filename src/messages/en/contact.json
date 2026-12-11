@@ -1,0 +1,53 @@
+{
+  "Contact": {
+    "eyebrow": "Contact / New projects",
+    "titleLine1": "GOT SOMETHING",
+    "titleLine2": "IN MIND?",
+    "titleAccent": "LET'S TALK.",
+    "introduction": "Tell us what you're imagining, what you need or what kind of project you'd like to bring to life. We'll review your proposal and find the best way to shape it.",
+    "introEyebrow": "Let's talk about your project",
+    "introTitle": "Every project starts with a conversation.",
+    "introDescription": "We work on creative and digital projects from a multidisciplinary perspective. If you have an idea, a need or a collaboration proposal, this is the place to start.",
+    "areasTitle": "Areas of work",
+    "areas": [
+      "Music and sound",
+      "Design",
+      "Web development",
+      "Audiovisual production"
+    ],
+    "faqTitle": "Have questions?",
+    "faqLink": "Browse frequently asked questions",
+    "formEyebrow": "Contact form",
+    "formTitle": "Tell us.",
+    "formDescription": "We'd love to hear about your project.",
+    "requiredFields": "* Required fields",
+    "honeypotLabel": "Leave this field empty",
+    "formSending": "Sending message...",
+    "formSuccess": "Your message has been sent successfully. Thank you for reaching out!",
+    "formError": "We couldn't send your message. Please try again later.",
+    "fields": {
+      "name": "Name",
+      "namePlaceholder": "Your name",
+      "email": "Email",
+      "emailPlaceholder": "email@example.com",
+      "subject": "Reason for contacting us",
+      "subjectPlaceholder": "Select an option",
+      "message": "Message",
+      "messagePlaceholder": "Tell us a little about your idea, project or enquiry..."
+    },
+    "reasons": {
+      "music": "Music and sound production",
+      "design": "Graphic design and visual identity",
+      "web": "Web design and development",
+      "audiovisual": "Audiovisual production",
+      "collaboration": "Professional enquiry or collaboration",
+      "other": "Other enquiry"
+    },
+    "privacy": {
+      "beforeLink": "I have read the",
+      "link": "Privacy Policy",
+      "afterLink": "and understand how my data will be processed to handle my enquiry."
+    },
+    "submit": "Send message"
+  }
+}

@@ -2,6 +2,9 @@ import { getRequestConfig } from 'next-intl/server';
 
 import { routing } from './routing';
 
+import esMessages from '@/messages/es';
+import enMessages from '@/messages/en';
+
 export default getRequestConfig(async ({ requestLocale }) => {
   const requestedLocale = await requestLocale;
 
@@ -11,6 +14,6 @@ export default getRequestConfig(async ({ requestLocale }) => {
 
   return {
     locale,
-    messages: (await import(`../messages/${locale}.json`)).default,
+    messages: locale === 'es' ? esMessages : enMessages,
   };
 });

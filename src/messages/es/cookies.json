@@ -1,0 +1,78 @@
+{
+  "Cookies": {
+    "title": "Política de cookies",
+    "introduction": "Esta Política de Cookies informa sobre el uso de cookies y otras tecnologías de almacenamiento y acceso a información que pueden utilizarse en el sitio web de Bajo Vigilancia.",
+    "lastUpdated": "Última actualización: diciembre de 2026.",
+    "sections": {
+      "whatAreCookies": {
+        "title": "¿Qué son las cookies y tecnologías similares?",
+        "paragraphs": [
+          "Las cookies son pequeños archivos que un sitio web o un servicio de terceros puede almacenar en el navegador de la persona usuaria. Permiten conservar información durante un periodo determinado y utilizarla en posteriores solicitudes.",
+          "Existen también tecnologías con funciones similares que almacenan información directamente en el navegador, como localStorage y sessionStorage. Aunque no son cookies en sentido estricto, su utilización también puede estar sujeta a la normativa aplicable sobre almacenamiento y acceso a información en los dispositivos de las personas usuarias.",
+          "Estas tecnologías pueden utilizarse con distintas finalidades, como permitir el funcionamiento de determinados servicios, recordar preferencias, proteger formularios o recopilar información sobre el uso de un sitio web."
+        ]
+      },
+      "currentServices": {
+        "title": "Tecnologías y servicios del sitio web",
+        "paragraphs": [
+          "Bajo Vigilancia utiliza servicios externos para determinadas funciones del sitio web, como la distribución de imágenes. Además, está prevista la incorporación de otras herramientas para la reproducción de vídeos y la protección de formularios.",
+          "La presencia de un proveedor externo no implica necesariamente que se instalen cookies o se almacene información en el dispositivo de la persona usuaria. Esto depende de la función utilizada, de su configuración y de las tecnologías que aplique cada proveedor.",
+          "Los apartados siguientes describen los servicios utilizados o previstos en el proyecto. La identificación exacta de cookies, almacenamiento, finalidades y plazos se completará después de realizar las comprobaciones técnicas correspondientes."
+        ]
+      },
+      "cloudinary": {
+        "title": "Cloudinary",
+        "paragraphs": [
+          "Bajo Vigilancia utiliza Cloudinary para alojar, gestionar y distribuir imágenes que se muestran en el sitio web.",
+          "La carga de recursos alojados en Cloudinary puede implicar comunicaciones entre el navegador y la infraestructura de este proveedor. No se atribuye en esta versión ninguna cookie o elemento concreto de almacenamiento a dicho servicio, ya que su comportamiento deberá comprobarse en el entorno publicado.",
+          "La información sobre las prácticas de privacidad y tecnologías del proveedor puede consultarse en la documentación y políticas oficiales de Cloudinary."
+        ]
+      },
+      "youtube": {
+        "title": "Vídeos integrados de YouTube",
+        "paragraphs": [
+          "Está prevista la incorporación de vídeos alojados en YouTube mediante reproductores integrados en algunas páginas del sitio web.",
+          "La carga de estos reproductores puede establecer comunicaciones con los servidores de Google y YouTube y permitir el uso de cookies u otras tecnologías de almacenamiento. La información que pueda recopilarse dependerá, entre otros factores, de la configuración del reproductor y de las opciones de privacidad que se utilicen.",
+          "Cuando se incorpore esta funcionalidad, se revisará su configuración y el comportamiento del reproductor para determinar qué información se comunica al proveedor, qué tecnologías se utilizan y si es necesario obtener el consentimiento previo de la persona usuaria."
+        ]
+      },
+      "turnstile": {
+        "title": "Cloudflare Turnstile",
+        "paragraphs": [
+          "Está prevista la utilización de Cloudflare Turnstile como mecanismo de protección del futuro formulario de contacto, con el objetivo de reducir los envíos automatizados y la actividad abusiva.",
+          "Este servicio puede procesar señales técnicas del navegador y de la conexión para evaluar las interacciones con el formulario. La información concreta sobre cookies, almacenamiento y datos técnicos tratados se completará cuando se integre el servicio y se compruebe su funcionamiento.",
+          "La incorporación de Turnstile y su configuración definitiva se documentarán en esta política antes de la puesta en funcionamiento del formulario."
+        ]
+      },
+      "emailServices": {
+        "title": "Servicios de envío de correo electrónico",
+        "paragraphs": [
+          "Bajo Vigilancia utiliza Resend, a través de su infraestructura de servidor, para enviar correos electrónicos relacionados con las funcionalidades de la aplicación, incluidas las notificaciones del formulario de contacto.",
+          "La utilización de un proveedor de correo electrónico, como Resend, puede implicar el tratamiento de datos necesarios para entregar los mensajes. Este tipo de comunicación no supone por sí mismo que se utilicen cookies en el navegador de la persona usuaria.",
+          "La configuración de los servicios de correo podrá actualizarse si cambian las funcionalidades o los proveedores utilizados. La información sobre el tratamiento de los datos personales enviados a través del formulario se recoge también en la Política de Privacidad."
+        ]
+      },
+      "browserManagement": {
+        "title": "Gestión del almacenamiento desde el navegador",
+        "paragraphs": [
+          "La persona usuaria puede consultar, bloquear o eliminar las cookies y otros datos almacenados desde las opciones de privacidad y seguridad de su navegador.",
+          "El bloqueo o eliminación de determinados elementos puede afectar al funcionamiento de algunas funcionalidades del sitio web o de servicios externos integrados.",
+          "La gestión de cookies desde el navegador no sustituye, cuando sea legalmente necesario, a los mecanismos de información y obtención del consentimiento que correspondan en el propio sitio web."
+        ]
+      },
+      "policyUpdates": {
+        "title": "Actualización de esta política",
+        "paragraphs": [
+          "Esta Política de Cookies podrá actualizarse cuando se incorporen, modifiquen o eliminen servicios o tecnologías que utilicen cookies u otros mecanismos de almacenamiento y acceso a información en el dispositivo de la persona usuaria.",
+          "Cuando se complete la integración de nuevas funcionalidades y la correspondiente revisión técnica, se actualizará la información sobre los proveedores, las finalidades, las tecnologías utilizadas y, cuando proceda, las opciones disponibles para gestionar el consentimiento."
+        ]
+      },
+      "contact": {
+        "title": "Contacto",
+        "paragraphs": [
+          "Para cualquier consulta relacionada con esta Política de Cookies o con el uso de tecnologías de almacenamiento en este sitio web, puedes ponerte en contacto con Bajo Vigilancia a través de los canales de contacto que se habilitarán en la página correspondiente."
+        ]
+      }
+    }
+  }
+}
