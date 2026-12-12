@@ -1,6 +1,6 @@
 import { cn } from '@/lib/utils/utils';
 import { useTranslations } from 'next-intl';
-import Link from 'next/link';
+import { Link } from '@/i18n/navigation';
 
 const FOOTER_LINKS = [
   { href: '/contact', key: 'contact' },

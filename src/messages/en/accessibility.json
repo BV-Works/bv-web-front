@@ -1,0 +1,64 @@
+{
+  "Accessibility": {
+    "title": "Accessibility",
+    "introduction": "Accessibility statement for the Bajo Vigilancia website, the criteria considered during its development and the channels available for reporting potential issues.",
+    "sections": {
+      "declaration": {
+        "title": "Accessibility statement",
+        "paragraphs": [
+          "Bajo Vigilancia is committed to working towards making this website accessible to as many people as possible, regardless of their abilities or the technology they use to access its content.",
+          "During the design, development and ongoing evolution of the website, the Web Content Accessibility Guidelines (WCAG) and the principles of the UNE-EN 301 549 standard are used as references. These references guide the development process but do not, in themselves, constitute a declaration of conformity."
+        ]
+      },
+      "compliance": {
+        "title": "Compliance status",
+        "paragraphs": [
+          "Website accessibility is part of an ongoing process of review and improvement as content and functionality are added and updated.",
+          "At this stage, no claim of full compliance with WCAG or UNE-EN 301 549 is made, as such compliance must be verified through the appropriate reviews and assessments. This statement describes the working criteria and accessibility objectives and does not constitute an independent certification of compliance."
+        ]
+      },
+      "measures": {
+        "title": "Accessibility measures and criteria",
+        "paragraphs": [
+          "The following aspects are considered during the design, development and review of the website, among others:"
+        ],
+        "items": [
+          "Use of an appropriate semantic structure to organise headings and content.",
+          "Keyboard navigation for interactive elements.",
+          "Visible focus indicators to identify interactive elements.",
+          "Accessible labels and names for controls and forms where necessary.",
+          "Alternative text for images that are relevant to understanding the content.",
+          "Appropriate identification of decorative elements to prevent them from creating unnecessary information for assistive technologies.",
+          "Responsive design for different screen sizes and devices.",
+          "Attention to readability, contrast and visual spacing between interactive elements."
+        ]
+      },
+      "limitations": {
+        "title": "Potentially inaccessible content",
+        "paragraphs": [
+          "Some audiovisual content or materials embedded from third-party platforms may present accessibility barriers that are not entirely dependent on the technical development of this website.",
+          "Certain content, components or features may also require further review, particularly as new sections, forms, media players or external services are introduced.",
+          "Any identified limitations will be reviewed progressively and, where feasible, alternatives or improvements will be considered to make the content more accessible."
+        ]
+      },
+      "technologies": {
+        "title": "Technologies used",
+        "paragraphs": [
+          "Website accessibility relies on standard web technologies such as HTML, CSS and JavaScript. Where necessary to provide semantic information or improve interaction with assistive technologies, WAI-ARIA attributes and patterns are used to complement semantic HTML."
+        ]
+      },
+      "contact": {
+        "title": "Feedback and contact",
+        "paragraphs": [
+          "If you encounter an accessibility barrier, navigation difficulty or any other issue related to accessing this website, you can report it so that it can be reviewed."
+        ],
+        "linkBefore": "To report an accessibility issue, you can use the",
+        "linkText": "contact page"
+      }
+    },
+    "dates": {
+      "prepared": "Date of preparation: to be confirmed.",
+      "reviewed": "Last reviewed: to be confirmed."
+    }
+  }
+}

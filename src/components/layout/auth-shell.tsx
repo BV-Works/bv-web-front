@@ -1,5 +1,6 @@
-import Link from 'next/link';
+﻿import { Link } from '@/i18n/navigation';
 import { DecorativeCorners } from '@/components/layout/decorative-corners';
+import { LocaleSwitcher } from './locale-switcher';
 
 export function AuthShell({ children }: { children: React.ReactNode }) {
   return (
@@ -33,6 +34,10 @@ export function AuthShell({ children }: { children: React.ReactNode }) {
       >
         BAJO VIGILANCIA
       </Link>
+
+      <div className="absolute right-10 top-10 z-50">
+        <LocaleSwitcher />
+      </div>
 
       <div className="relative z-10 flex w-full justify-center">{children}</div>
     </div>
