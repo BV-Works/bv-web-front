@@ -1,6 +1,6 @@
 'use client';
 
-import { useLocale } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import { usePathname, useRouter } from '@/i18n/navigation';
 import type { Locale } from '@/i18n/config';
 
@@ -8,6 +8,7 @@ export function LocaleSwitcher() {
   const locale = useLocale() as Locale;
   const pathname = usePathname();
   const router = useRouter();
+  const t = useTranslations('Navigation');
 
   const switchLocale = (nextLocale: Locale) => {
     if (nextLocale === locale) return;
@@ -22,8 +23,9 @@ export function LocaleSwitcher() {
 
   return (
     <div
+      role="group"
+      aria-label={t('languageSelector')}
       className="flex items-center justify-end gap-2 text-sm font-bold"
-      aria-label="Language selector"
     >
       <button
         type="button"

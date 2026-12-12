@@ -25,6 +25,7 @@
     "formSending": "Enviando mensaje...",
     "formSuccess": "Tu mensaje se ha enviado correctamente. ¡Gracias por escribirnos!",
     "formError": "No hemos podido enviar tu mensaje. Inténtalo de nuevo más tarde.",
+    "captchaError": "No se ha podido completar la verificación de seguridad. Inténtalo de nuevo.",
     "fields": {
       "name": "Nombre",
       "namePlaceholder": "Tu nombre",

@@ -15,6 +15,7 @@
     },
     "openMenu": "Open navigation menu",
     "closeMenu": "Close navigation menu",
-    "mainNavigation": "Main navigation"
+    "mainNavigation": "Main navigation",
+    "languageSelector": "Language selector"
   }
 }

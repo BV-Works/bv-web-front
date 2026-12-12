@@ -35,10 +35,11 @@
       "dataCategories": {
         "title": "Personal data processed",
         "paragraphs": [
-          "The personal data processed will depend on how users interact with the website and on the features that are available.",
-          "Once the contact form is enabled, it may request the information necessary to handle an enquiry, such as a name, email address and message. The final fields will be determined when the form is implemented.",
-          "During browsing, hosting, infrastructure, content delivery and security providers may process technical data required to deliver and protect their services, such as IP addresses, browser information, connection data and technical security logs.",
-          "When multimedia content or external services are integrated, their providers may receive technical connection and browser data required to deliver that content or provide their services.",
+          "The personal data processed will depend on how users interact with the website and on the features available.",
+          "The contact form collects the information needed to handle an enquiry: name, email address, reason for contact and message content. Additional information may also be provided in the subject field, where available.",
+          "The form includes technical safeguards against automated submissions and abusive activity. For this purpose, Cloudflare Turnstile may process technical browser and connection signals, as well as information required to verify the interaction.",
+          "While users browse the website, hosting, infrastructure, content delivery and security providers may process technical data required to provide and protect their services, such as IP addresses, browser information, connection data and technical logs.",
+          "Loading images and other resources hosted by external services may involve communications between the browser and the relevant providers, which may process the technical data required to deliver those resources.",
           "Users are advised not to include particularly sensitive information or personal data relating to third parties that is not necessary to handle their enquiry."
         ]
       },
@@ -46,12 +47,12 @@
         "title": "Purposes of processing",
         "paragraphs": [
           "Personal data may be processed for the following purposes, depending on the interaction and the features available:",
-          "Receiving, managing and responding to enquiries, information requests and messages submitted through the available contact channels.",
-          "Maintaining the communications required to assess potential collaborations, commissions or professional relationships requested by interested individuals.",
-          "Managing, where applicable, preliminary steps towards providing services and any professional or contractual relationships that may be established.",
-          "Ensuring the security, availability and integrity of the website, and preventing automated submissions, abuse and malicious activity.",
-          "Correctly delivering content, images and other resources integrated into the website pages.",
-          "Meeting the legal obligations applicable to the data controller."
+          "To receive, manage and respond to enquiries, requests for information and messages submitted through the contact form.",
+          "To maintain the communications required to assess potential collaborations, commissions or professional relationships requested by interested parties.",
+          "Where applicable, to manage preliminary steps towards providing services and any professional or contractual relationships that may be established.",
+          "To ensure the security, availability and integrity of the website, and to prevent automated submissions, abuse and malicious activity through mechanisms such as Cloudflare Turnstile.",
+          "To deliver the content, images and other resources integrated into the website correctly.",
+          "To comply with the legal obligations applicable to the data controller."
         ]
       },
       "legalBasis": {
@@ -66,41 +67,41 @@
         ]
       },
       "mandatoryData": {
-        "title": "Whether providing data is mandatory",
+        "title": "Mandatory nature of data",
         "paragraphs": [
-          "When the contact form is enabled, the fields necessary to receive and handle an enquiry will be identified. Failure to provide essential information may prevent the form from being submitted or the request from being answered.",
-          "Any additional information that is not necessary to handle the enquiry will be optional.",
-          "Submitting an enquiry does not require the parties to enter into a contractual relationship and does not automatically add the interested person to a marketing mailing list."
+          "To submit an enquiry through the contact form, users must provide the information marked as mandatory, including their name, email address, reason for contact and message content, and acknowledge the privacy information.",
+          "The subject field, where available, is optional. Failure to provide the mandatory information will prevent the form from being submitted or the enquiry from being properly handled.",
+          "Submitting an enquiry does not create a contractual relationship or automatically add the interested party to a mailing list for commercial communications."
         ]
       },
       "recipients": {
-        "title": "Service providers and recipients",
+        "title": "Service providers and recipients of data",
         "paragraphs": [
-          "Technology providers may be involved in delivering and maintaining the website, including providers that host content, deliver resources, provide infrastructure or help protect available features.",
-          "Bajo Vigilancia does not sell or trade users' personal data. Data may be disclosed to providers where necessary to deliver the relevant services, comply with legal obligations or respond to requests from competent authorities.",
+          "Technology providers are involved in delivering and maintaining the website's services, including hosting, infrastructure, content delivery, email delivery and security mechanisms.",
+          "Bajo Vigilancia does not sell or commercially exploit users' personal data. Data may be processed by technology providers where necessary to deliver the relevant services, comply with legal obligations or respond to requests from competent authorities.",
           "Cloudinary: used to host, manage and deliver images displayed on the website. Its involvement may entail processing technical data required to deliver the requested resources.",
-          "Infrastructure and hosting: providers involved in hosting, operating and securing the website infrastructure may process technical connection data and logs required to deliver and protect their services. The specific providers and functions will be identified following a review of the deployed infrastructure.",
-          "Cloudflare Turnstile: planned for the future contact form to help prevent automated submissions and abusive activity. Its involvement and the data processed will be documented once the service is integrated.",
-          "YouTube: videos may be embedded through integrated players in the future. If this feature is implemented, the provider may receive technical connection and browser data according to the player configuration and its own policies.",
-          "Email services: the Bajo Vigilancia backend has an email-sending integration used by application features. Reusing it to handle contact form notifications is under consideration. The specific provider and its role in this processing will be identified once the implementation has been decided.",
-          "The final list of providers, their roles and the applicable conditions will be completed once the relevant features have been implemented and reviewed."
+          "Cloudflare: provides services related to website hosting and delivery, as well as security mechanisms. Cloudflare Turnstile is used to protect the contact form against automated submissions and abusive activity, and may process technical browser and connection signals.",
+          "Render: provides the hosting infrastructure for the server that processes website requests and manages backend features. It may process connection data and technical logs required to provide and protect this service.",
+          "Resend: used to send emails generated by the application's features, including contact form notifications. The information submitted through the form is processed to generate and deliver the message to the recipient specified by Bajo Vigilancia.",
+          "Messages and information submitted through the contact form are not added to a database or other storage system operated by Bajo Vigilancia. They are processed for the purpose of sending an email to the data controller's contact account. Once received, the message is also subject to the operation and terms of the email service used by the recipient.",
+          "The complete identification of providers, their roles, applicable terms and any additional processing activities will be reviewed before this policy is published in its final form."
         ]
       },
       "internationalTransfers": {
         "title": "International data transfers",
         "paragraphs": [
-          "Some technology providers may be established outside the European Economic Area or use infrastructure located in third countries. Providing their services could involve international transfers of personal data.",
-          "Where international transfers take place, they must comply with GDPR requirements and rely on an adequacy decision or on the safeguards and mechanisms provided for by law in each case.",
-          "The providers making transfers, destination countries and applicable safeguards will be identified once the services used on the deployed website have been confirmed."
+          "Some technology providers used to deliver the website's services may be established outside the European Economic Area or use infrastructure located in third countries. Their involvement may entail international transfers of personal data.",
+          "Where international transfers take place, they must comply with the requirements of the GDPR and rely on an adequacy decision or on the safeguards and mechanisms provided for by applicable law.",
+          "The identification of providers carrying out transfers, destination countries and applicable safeguards remains subject to verification of the terms and configurations of the services used. This information will be completed before the final publication of the policy."
         ]
       },
       "retention": {
         "title": "Data retention",
         "paragraphs": [
-          "Personal data will be retained for as long as necessary to handle the enquiry or request for which it was collected.",
-          "Where data relates to a potential collaboration or provision of services, it may be retained while the communications and steps required to assess or manage that relationship are ongoing.",
-          "Once the purpose for which the data was collected has ended, the data will be deleted when no longer necessary, unless it must be retained to meet legal obligations or to establish, exercise or defend legal claims. Where applicable, it will be restricted for the legally required periods.",
-          "Technical logs and data processed by external providers will be retained in accordance with the periods and conditions established for each service."
+          "Bajo Vigilancia does not store messages or information submitted through the contact form in its own databases or other storage systems. This information is processed to generate and send an email to the data controller's contact account.",
+          "Once the message has been received, its retention depends on how the data controller manages their email account and on the terms of the provider of that service.",
+          "Technology providers involved in operating the website, protecting the contact form and sending emails may retain certain technical data, activity logs or message delivery information for the periods established for each service.",
+          "The specific retention periods applicable to technical logs, data processed by external providers and received messages remain subject to verification. This information will be completed before the final publication of the policy."
         ]
       },
       "rights": {

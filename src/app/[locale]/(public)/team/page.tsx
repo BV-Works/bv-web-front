@@ -1,12 +1,14 @@
 'use client';
 
 import { useEffect } from 'react';
+import { useTranslations } from 'next-intl';
 import { ProfileCarousel } from '@/components/profile/profile-carousel';
 import { Skeleton } from '@/components/ui/skeleton';
 import { usePublicProfilesStore } from '@/lib/stores/profiles.store';
 import { PublicShell } from '@/components/layout/public-shell';
 
 export default function TeamPage() {
+  const t = useTranslations('Team');
   const { profiles, isLoading, loadProfiles } = usePublicProfilesStore();
 
   useEffect(() => {
@@ -19,13 +21,10 @@ export default function TeamPage() {
         <div className="w-full max-w-7xl">
           <div className="max-w-4xl pl-0 md:pl-6">
             <h1 className="mb-4 font-display text-[clamp(4rem,9vw,7rem)] font-extrabold leading-none max-[1100px]:text-[5rem] max-[830px]:text-[4.2rem] max-[510px]:text-[3.3rem] text-balance">
-              TEAM
+              {t('title')}
             </h1>
 
-            <p className="mt-4 text-base italic text-muted-foreground">
-              Meet the people behind Bajo Vigilancia and discover the professionals shaping every
-              project from concept to final delivery.
-            </p>
+            <p className="mt-4 text-base italic text-muted-foreground">{t('description')}</p>
           </div>
 
           {isLoading ? (
@@ -44,10 +43,21 @@ export default function TeamPage() {
               ))}
             </div>
           ) : profiles.length === 0 ? (
-            <p className="text-center text-muted-foreground">No profiles found</p>
+            <p className="text-center text-muted-foreground" role="status">
+              {t('empty')}
+            </p>
           ) : (
             <div className="mt-16">
-              <ProfileCarousel profiles={profiles} basePath="/team" />
+              <ProfileCarousel
+                profiles={profiles}
+                basePath="/team"
+                labels={{
+                  empty: t('empty'),
+                  carouselLabel: t('carouselLabel'),
+                  scrollPrevious: t('scrollPrevious'),
+                  scrollNext: t('scrollNext'),
+                }}
+              />
             </div>
           )}
         </div>

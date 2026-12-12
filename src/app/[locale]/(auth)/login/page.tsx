@@ -1,8 +1,8 @@
 'use client';
 
 import { useState } from 'react';
-import { useRouter } from 'next/navigation';
-import Link from 'next/link';
+import { useRouter, Link } from '@/i18n/navigation';
+import { useTranslations } from 'next-intl';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { z } from 'zod';
@@ -17,19 +17,23 @@ import { Spinner } from '@/components/ui/spinner';
 
 import { useAuthStore, getRedirectPath } from '@/lib/stores/auth.store';
 
-const schema = z.object({
-  email: z.string().email('Please enter a valid email'),
-  password: z.string().min(1, 'Password is required'),
-});
-
-type FormData = z.infer<typeof schema>;
+type FormData = {
+  email: string;
+  password: string;
+};
 
 export default function LoginPage() {
+  const t = useTranslations('Auth.login');
   const router = useRouter();
 
   const { login, isLoading } = useAuthStore();
 
   const [error, setError] = useState<string | null>(null);
+
+  const schema = z.object({
+    email: z.string().email(t('validation.email')),
+    password: z.string().min(1, t('validation.password')),
+  });
 
   const {
     register,
@@ -45,7 +49,7 @@ export default function LoginPage() {
     const result = await login(data.email, data.password);
 
     if (!result.success) {
-      setError(result.error || 'Login failed');
+      setError(result.error || t('error'));
       return;
     }
 
@@ -59,7 +63,7 @@ export default function LoginPage() {
   return (
     <Card
       className="
-        w-full 
+        w-full
         max-w-sm
         border-none
         bg-[var(--color-paper-translucent)]
@@ -75,82 +79,94 @@ export default function LoginPage() {
             tracking-tight
           "
         >
-          Log in
+          {t('title')}
         </CardTitle>
 
-        <CardDescription className="font-display tracking-wide">
-          Accede a tu perfil en Bajo Vigilancia.
-        </CardDescription>
+        <CardDescription className="font-display tracking-wide">{t('description')}</CardDescription>
       </CardHeader>
 
       <CardContent className="px-8 pb-8">
         <form onSubmit={handleSubmit(onSubmit)} className="space-y-4">
           {error && (
-            <Alert variant="destructive">
+            <Alert variant="destructive" role="alert">
               <AlertDescription>{error}</AlertDescription>
             </Alert>
           )}
 
           <div className="space-y-2">
-            <Label htmlFor="email">Email</Label>
+            <Label htmlFor="email">{t('email')}</Label>
 
             <Input
               className="
-                  bg-transparent
-                  border-foreground/20
-                "
+                bg-transparent
+                border-foreground/20
+              "
               id="email"
               type="email"
-              placeholder="email@example.com"
+              placeholder={t('emailPlaceholder')}
+              autoComplete="email"
+              required
+              aria-invalid={!!errors.email}
+              aria-describedby={errors.email ? 'email-error' : undefined}
               {...register('email')}
             />
 
-            {errors.email && <p className="text-sm text-destructive">{errors.email.message}</p>}
+            {errors.email && (
+              <p id="email-error" className="text-sm text-destructive">
+                {errors.email.message}
+              </p>
+            )}
           </div>
 
           <div className="space-y-2">
             <div className="flex items-center justify-between">
-              <Label htmlFor="password">Password</Label>
+              <Label htmlFor="password">{t('password')}</Label>
 
               <Link
                 href="/forgot-password"
                 className="
-                    text-sm
-                    text-muted-foreground
-                    hover:text-foreground
-                  "
+                  text-sm
+                  text-muted-foreground
+                  hover:text-foreground
+                "
               >
-                Forgot password?
+                {t('forgotPassword')}
               </Link>
             </div>
 
             <Input
               className="
-                  bg-transparent
-                  border-foreground/20
-                "
+                bg-transparent
+                border-foreground/20
+              "
               id="password"
               type="password"
+              autoComplete="current-password"
+              required
+              aria-invalid={!!errors.password}
+              aria-describedby={errors.password ? 'password-error' : undefined}
               {...register('password')}
             />
 
             {errors.password && (
-              <p className="text-sm text-destructive">{errors.password.message}</p>
+              <p id="password-error" className="text-sm text-destructive">
+                {errors.password.message}
+              </p>
             )}
           </div>
 
           <Button
             className="
-                w-full
-                font-display
-                font-extrabold
-                tracking-wide
-              "
+              w-full
+              font-display
+              font-extrabold
+              tracking-wide
+            "
             type="submit"
             disabled={isLoading}
           >
             {isLoading && <Spinner className="mr-2 h-4 w-4" />}
-            Log in
+            {t('submit')}
           </Button>
         </form>
 
@@ -158,12 +174,12 @@ export default function LoginPage() {
           <Link
             href="/"
             className="
-                text-sm
-                text-muted-foreground
-                hover:text-foreground
-              "
+              text-sm
+              text-muted-foreground
+              hover:text-foreground
+            "
           >
-            Back to home
+            {t('backHome')}
           </Link>
         </div>
       </CardContent>

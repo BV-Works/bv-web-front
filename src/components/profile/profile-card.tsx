@@ -15,7 +15,7 @@ export function ProfileCard({ profile, basePath }: ProfileCardProps) {
         <CardContent className="p-5 pt-6">
           <div className="flex h-full flex-col">
             <Avatar className="mb-5 h-28 w-28 border-2 border-foreground/10 transition-all duration-300 group-hover:border-primary">
-              <AvatarImage src={profile.avatar_url ?? undefined} alt={profile.display_name} />
+              <AvatarImage src={profile.avatar_url ?? undefined} alt="" />
               <AvatarFallback className="text-2xl">
                 {profile.display_name.slice(0, 2).toUpperCase()}
               </AvatarFallback>

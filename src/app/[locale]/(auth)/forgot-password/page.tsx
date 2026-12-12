@@ -1,7 +1,8 @@
 'use client';
 
-import { useState } from 'react';
-import Link from 'next/link';
+import { useEffect, useState } from 'react';
+import { Link } from '@/i18n/navigation';
+import { useTranslations } from 'next-intl';
 
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 
@@ -14,19 +15,27 @@ import { Spinner } from '@/components/ui/spinner';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { z } from 'zod';
+
 import { useAuthStore } from '@/lib/stores/auth.store';
 
-const schema = z.object({
-  email: z.string().email('Please enter a valid email'),
-});
-
-type FormData = z.infer<typeof schema>;
+type FormData = {
+  email: string;
+};
 
 export default function ForgotPasswordPage() {
+  const t = useTranslations('Auth.forgotPassword');
+
   const [loading, setLoading] = useState(false);
   const [success, setSuccess] = useState(false);
+  const [error, setError] = useState<string | null>(null);
   const [cooldown, setCooldown] = useState(0);
+
   const forgotPassword = useAuthStore((state) => state.forgotPassword);
+
+  const schema = z.object({
+    email: z.string().email(t('validation.email')),
+  });
+
   const {
     register,
     handleSubmit,
@@ -35,77 +44,95 @@ export default function ForgotPasswordPage() {
     resolver: zodResolver(schema),
   });
 
+  useEffect(() => {
+    if (cooldown <= 0) return;
+
+    const timer = setTimeout(() => {
+      setCooldown((value) => Math.max(value - 1, 0));
+    }, 1000);
+
+    return () => clearTimeout(timer);
+  }, [cooldown]);
+
   const onSubmit = async (data: FormData) => {
     setLoading(true);
+    setError(null);
 
-    const result = await forgotPassword(data.email);
+    try {
+      const result = await forgotPassword(data.email);
 
-    setLoading(false);
+      if (!result.success) {
+        setError(result.error || t('error'));
+        return;
+      }
 
-    if (!result.success) {
-      return;
+      setSuccess(true);
+      setCooldown(60);
+    } catch {
+      setError(t('error'));
+    } finally {
+      setLoading(false);
     }
-
-    setSuccess(true);
-    setCooldown(60);
-
-    const timer = setInterval(() => {
-      setCooldown((v) => {
-        if (v <= 1) {
-          clearInterval(timer);
-          return 0;
-        }
-
-        return v - 1;
-      });
-    }, 1000);
   };
 
   return (
     <Card className="w-full max-w-sm border-none bg-[var(--color-paper-translucent)] backdrop-blur-sm">
       <CardHeader className="px-8 pt-8">
         <CardTitle className="font-display text-5xl font-extrabold tracking-tight">
-          Forgot
+          {t('title')}
         </CardTitle>
 
-        <CardDescription>
-          {success
-            ? 'If an account exists, you will receive an email shortly.'
-            : 'Enter your email to receive a password reset link.'}
-        </CardDescription>
+        <CardDescription>{success ? t('success') : t('description')}</CardDescription>
       </CardHeader>
 
       <CardContent className="px-8 pb-8">
         {success ? (
           <div className="space-y-4">
-            <Alert>
-              <AlertDescription>
-                Si existe una cuenta con ese correo recibirás instrucciones.
-              </AlertDescription>
+            <Alert role="status" aria-live="polite">
+              <AlertDescription>{t('success')}</AlertDescription>
             </Alert>
 
             <Button
+              type="button"
               variant="outline"
               className="w-full"
-              disabled={cooldown > 0}
-              onClick={() => setSuccess(false)}
+              disabled={cooldown > 0 || loading}
+              onClick={() => {
+                setSuccess(false);
+                setError(null);
+              }}
             >
-              {cooldown > 0 ? `Reenviar en ${cooldown}s` : 'Enviar de nuevo'}
+              {cooldown > 0 ? t('resendCountdown', { seconds: cooldown }) : t('resend')}
             </Button>
           </div>
         ) : (
           <form onSubmit={handleSubmit(onSubmit)} className="space-y-4">
+            {error && (
+              <Alert variant="destructive" role="alert">
+                <AlertDescription>{error}</AlertDescription>
+              </Alert>
+            )}
+
             <div className="space-y-2">
-              <Label>Email</Label>
+              <Label htmlFor="email">{t('email')}</Label>
 
               <Input
                 className="bg-transparent border-foreground/20"
+                id="email"
                 type="email"
-                placeholder="email@example.com"
+                placeholder={t('emailPlaceholder')}
+                autoComplete="email"
+                required
+                aria-invalid={!!errors.email}
+                aria-describedby={errors.email ? 'email-error' : undefined}
                 {...register('email')}
               />
 
-              {errors.email && <p className="text-sm text-destructive">{errors.email.message}</p>}
+              {errors.email && (
+                <p id="email-error" className="text-sm text-destructive">
+                  {errors.email.message}
+                </p>
+              )}
             </div>
 
             <Button
@@ -114,14 +141,14 @@ export default function ForgotPasswordPage() {
               disabled={loading}
             >
               {loading && <Spinner className="mr-2 h-4 w-4" />}
-              Send reset link
+              {t('submit')}
             </Button>
           </form>
         )}
 
         <div className="mt-6 text-center">
           <Link href="/login" className="text-sm text-muted-foreground hover:text-foreground">
-            Back to login
+            {t('backToLogin')}
           </Link>
         </div>
       </CardContent>

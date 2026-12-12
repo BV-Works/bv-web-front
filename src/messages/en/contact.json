@@ -25,6 +25,7 @@
     "formSending": "Sending message...",
     "formSuccess": "Your message has been sent successfully. Thank you for reaching out!",
     "formError": "We couldn't send your message. Please try again later.",
+    "captchaError": "Security verification could not be completed. Please try again.",
     "fields": {
       "name": "Name",
       "namePlaceholder": "Your name",

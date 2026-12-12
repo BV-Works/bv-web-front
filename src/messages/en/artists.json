@@ -1,0 +1,10 @@
+{
+  "Artists": {
+    "title": "ARTISTS",
+    "description": "Discover our talented roster of artists and musicians.",
+    "empty": "No profiles found.",
+    "carouselLabel": "Artist profiles",
+    "scrollPrevious": "Scroll profiles to the left",
+    "scrollNext": "Scroll profiles to the right"
+  }
+}
