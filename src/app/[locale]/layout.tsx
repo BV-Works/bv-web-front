@@ -2,10 +2,12 @@ import type { Metadata } from 'next';
 import { NextIntlClientProvider } from 'next-intl';
 import { getLocale, getMessages } from 'next-intl/server';
 import localFont from 'next/font/local';
-
+import { routing } from '@/i18n/routing';
 import '@/app/globals.css';
 
-export const runtime = 'edge';
+export function generateStaticParams() {
+  return routing.locales.map((locale) => ({ locale }));
+}
 
 /**
  * Brand fonts:

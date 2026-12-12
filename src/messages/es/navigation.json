@@ -15,6 +15,7 @@
     },
     "openMenu": "Abrir menú de navegación",
     "closeMenu": "Cerrar menú de navegación",
-    "mainNavigation": "Navegación principal"
+    "mainNavigation": "Navegación principal",
+    "languageSelector": "Selector de idioma"
   }
 }

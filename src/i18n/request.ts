@@ -1,3 +1,6 @@
+import * as rootParams from 'next/root-params';
+import { notFound } from 'next/navigation';
+import { hasLocale } from 'next-intl';
 import { getRequestConfig } from 'next-intl/server';
 
 import { routing } from './routing';
@@ -5,12 +8,16 @@ import { routing } from './routing';
 import esMessages from '@/messages/es';
 import enMessages from '@/messages/en';
 
-export default getRequestConfig(async ({ requestLocale }) => {
-  const requestedLocale = await requestLocale;
+export default getRequestConfig(async ({ locale }) => {
+  if (!locale) {
+    const paramValue = await rootParams.locale();
 
-  const locale = routing.locales.includes(requestedLocale as (typeof routing.locales)[number])
-    ? (requestedLocale as (typeof routing.locales)[number])
-    : routing.defaultLocale;
+    if (hasLocale(routing.locales, paramValue)) {
+      locale = paramValue;
+    } else {
+      notFound();
+    }
+  }
 
   return {
     locale,
