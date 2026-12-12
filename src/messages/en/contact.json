@@ -9,12 +9,7 @@
     "introTitle": "Every project starts with a conversation.",
     "introDescription": "We work on creative and digital projects from a multidisciplinary perspective. If you have an idea, a need or a collaboration proposal, this is the place to start.",
     "areasTitle": "Areas of work",
-    "areas": [
-      "Music and sound",
-      "Design",
-      "Web development",
-      "Audiovisual production"
-    ],
+    "areas": ["Music and sound", "Design", "Web development", "Audiovisual production"],
     "faqTitle": "Have questions?",
     "faqLink": "Browse frequently asked questions",
     "formEyebrow": "Contact form",

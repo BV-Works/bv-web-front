@@ -5,6 +5,8 @@ import localFont from 'next/font/local';
 
 import '@/app/globals.css';
 
+export const runtime = 'edge';
+
 /**
  * Brand fonts:
  * - Stara (ExtraBold/Bold) -> titles & navigation
@@ -15,7 +17,11 @@ const stara = localFont({
   display: 'swap',
   src: [
     { path: '../../assets/fonts/Stara-Bold-BF65962709c55b4.otf', weight: '700', style: 'normal' },
-    { path: '../../assets/fonts/Stara-ExtraBold-BF659627090225d.otf', weight: '800', style: 'normal' },
+    {
+      path: '../../assets/fonts/Stara-ExtraBold-BF659627090225d.otf',
+      weight: '800',
+      style: 'normal',
+    },
   ],
 });
 

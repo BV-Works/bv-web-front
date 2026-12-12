@@ -17,11 +17,7 @@ interface ProfileCarouselProps {
   };
 }
 
-export function ProfileCarousel({
-  profiles,
-  basePath,
-  labels,
-}: ProfileCarouselProps) {
+export function ProfileCarousel({ profiles, basePath, labels }: ProfileCarouselProps) {
   const scrollRef = useRef<HTMLDivElement>(null);
   const [canScrollLeft, setCanScrollLeft] = useState(false);
   const [canScrollRight, setCanScrollRight] = useState(false);
@@ -31,9 +27,7 @@ export function ProfileCarousel({
     if (!el) return;
 
     setCanScrollLeft(el.scrollLeft > 12);
-    setCanScrollRight(
-      el.scrollLeft + el.clientWidth < el.scrollWidth - 12
-    );
+    setCanScrollRight(el.scrollLeft + el.clientWidth < el.scrollWidth - 12);
   };
 
   useEffect(() => {

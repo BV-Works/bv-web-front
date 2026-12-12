@@ -1,10 +1,7 @@
-
 // PASO A FUTURO: DESENVOLVIMENTO DE LA APLICACIÓN WEB CON NEXT.JS Y NEXT-INTL
-
 
 // import { ReactNode } from "react";
 // import { NextIntlClientProvider } from 'next-intl';
-
 
 // type Props = {
 //   locale: string;

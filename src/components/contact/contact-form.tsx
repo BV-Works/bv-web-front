@@ -273,7 +273,9 @@ export function ContactForm() {
               )}
 
               {turnstileError && (
-                <p role="alert" className="mt-2 text-xs text-destructive">{t('captchaError')}</p>
+                <p role="alert" className="mt-2 text-xs text-destructive">
+                  {t('captchaError')}
+                </p>
               )}
             </div>
 

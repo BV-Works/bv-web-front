@@ -17,13 +17,9 @@ export default function HomePage() {
             Bajo Vigilancia <span>Music &amp; Design</span>
           </h1>
 
-          <p className="max-w-full text-justify text-base italic">
-            {t('subtitle')}
-          </p>
+          <p className="max-w-full text-justify text-base italic">{t('subtitle')}</p>
 
-          <p className="max-w-full text-justify text-base font-bold italic">
-            {t('description')}
-          </p>
+          <p className="max-w-full text-justify text-base font-bold italic">{t('description')}</p>
 
           <p className="mt-6 text-base">
             {t('cta')}{' '}
