@@ -1,8 +1,8 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import Link from 'next/link';
-import { usePathname } from 'next/navigation';
+import { Link, usePathname } from '@/i18n/navigation';
+import { LocaleSwitcher } from './locale-switcher';
 import { cn } from '@/lib/utils/utils';
 import { DecorativeCorners } from './decorative-corners';
 import { useTranslations } from 'next-intl';
@@ -159,6 +159,9 @@ export function PublicHeader() {
             </Link>
           </li>
         </ul>
+        <div className="mb-6 pr-4">
+          <LocaleSwitcher />
+        </div>
       </nav>
     </header>
   );

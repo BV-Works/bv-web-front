@@ -1,14 +1,26 @@
-import {getRequestConfig} from 'next-intl/server';
-import {defaultLocale, locales} from './config';
+import * as rootParams from 'next/root-params';
+import { notFound } from 'next/navigation';
+import { hasLocale } from 'next-intl';
+import { getRequestConfig } from 'next-intl/server';
 
-export default getRequestConfig(async ({locale}) => {
-  const currentLocale =
-    locale && locales.includes(locale as (typeof locales)[number])
-      ? locale
-      : defaultLocale;
+import { routing } from './routing';
+
+import esMessages from '@/messages/es';
+import enMessages from '@/messages/en';
+
+export default getRequestConfig(async ({ locale }) => {
+  if (!locale) {
+    const paramValue = await rootParams.locale();
+
+    if (hasLocale(routing.locales, paramValue)) {
+      locale = paramValue;
+    } else {
+      notFound();
+    }
+  }
 
   return {
-    locale: currentLocale,
-    messages: (await import(`../messages/${currentLocale}.json`)).default
+    locale,
+    messages: locale === 'es' ? esMessages : enMessages,
   };
 });

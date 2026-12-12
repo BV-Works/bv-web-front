@@ -1,0 +1,12 @@
+{
+  "Faq": {
+    "eyebrow": "Preguntas frecuentes",
+    "title": "FAQ",
+    "introduction": "Un espacio para resolver dudas sobre Bajo Vigilancia, nuestros servicios y nuestra forma de trabajar.",
+    "status": "En preparación",
+    "comingSoon": "Estamos preparando las respuestas.",
+    "description": "Estamos dando forma a esta sección para reunir información útil sobre nuestros servicios, procesos y colaboraciones. Mientras tanto, puedes ponerte en contacto con nosotros directamente.",
+    "contactPrompt": "¿Tienes alguna consulta?",
+    "contactLink": "Hablemos"
+  }
+}

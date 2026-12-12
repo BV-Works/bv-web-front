@@ -1,0 +1,21 @@
+{
+  "Navigation": {
+    "home": "HOME",
+    "services": "SERVICES",
+    "team": "TEAM",
+    "artists": "ARTISTS",
+    "contact": "CONTACT",
+    "faq": "FAQ",
+    "login": "LOGIN",
+    "submenu": {
+      "mix": "MIXING",
+      "mastering": "MASTERING",
+      "studio": "STUDIO",
+      "design": "DESIGN"
+    },
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close navigation menu",
+    "mainNavigation": "Main navigation",
+    "languageSelector": "Language selector"
+  }
+}

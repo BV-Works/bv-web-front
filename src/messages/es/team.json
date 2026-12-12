@@ -1,0 +1,10 @@
+{
+  "Team": {
+    "title": "EQUIPO",
+    "description": "Conoce a las personas que están detrás de Bajo Vigilancia y descubre a los profesionales que dan forma a cada proyecto, desde la idea inicial hasta su entrega final.",
+    "empty": "No se han encontrado perfiles.",
+    "carouselLabel": "Perfiles del equipo",
+    "scrollPrevious": "Desplazar perfiles hacia la izquierda",
+    "scrollNext": "Desplazar perfiles hacia la derecha"
+  }
+}

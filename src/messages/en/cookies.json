@@ -1,0 +1,78 @@
+{
+  "Cookies": {
+    "title": "Cookie Policy",
+    "introduction": "This Cookie Policy explains the use of cookies and other technologies for storing and accessing information that may be used on the Bajo Vigilancia website.",
+    "lastUpdated": "Last updated: December 2026.",
+    "sections": {
+      "whatAreCookies": {
+        "title": "What are cookies and similar technologies?",
+        "paragraphs": [
+          "Cookies are small files that a website or third-party service may store in a user's browser. They allow information to be retained for a certain period and used in subsequent requests.",
+          "Other technologies with similar functions can also store information directly in the browser, such as localStorage and sessionStorage. Although these are not cookies in the strict sense, their use may also be subject to applicable regulations on storing and accessing information on users' devices.",
+          "These technologies may serve different purposes, such as enabling certain services to function, remembering preferences, protecting forms or collecting information about how a website is used."
+        ]
+      },
+      "currentServices": {
+        "title": "Website technologies and services",
+        "paragraphs": [
+          "Bajo Vigilancia uses external services for certain website functions, such as image delivery. Other tools are also planned for video playback and form protection.",
+          "The presence of an external provider does not necessarily mean that cookies are set or information is stored on the user's device. This depends on the function being used, its configuration and the technologies applied by each provider.",
+          "The following sections describe services currently used or planned for the project. Exact information about cookies, storage, purposes and retention periods will be completed after the relevant technical checks have been carried out."
+        ]
+      },
+      "cloudinary": {
+        "title": "Cloudinary",
+        "paragraphs": [
+          "Bajo Vigilancia uses Cloudinary to host, manage and deliver images displayed on the website.",
+          "Loading resources hosted by Cloudinary may involve communications between the browser and the provider's infrastructure. This version does not attribute any specific cookie or storage item to this service, as its behaviour must be checked on the deployed website.",
+          "Information about the provider's privacy practices and technologies can be found in Cloudinary's official documentation and policies."
+        ]
+      },
+      "youtube": {
+        "title": "Embedded YouTube videos",
+        "paragraphs": [
+          "The website is expected to include videos hosted on YouTube through embedded players on certain pages.",
+          "Loading these players may establish communications with Google and YouTube servers and may involve the use of cookies or other storage technologies. The information that may be collected will depend, among other factors, on the player configuration and the privacy options in use.",
+          "When this functionality is introduced, its configuration and player behaviour will be reviewed to determine what information is communicated to the provider, which technologies are used and whether prior user consent is required."
+        ]
+      },
+      "turnstile": {
+        "title": "Cloudflare Turnstile",
+        "paragraphs": [
+          "Bajo Vigilancia plans to use Cloudflare Turnstile to protect the future contact form and reduce automated submissions and abusive activity.",
+          "This service may process technical browser and connection signals to assess interactions with the form. Specific information about cookies, storage and technical data processed will be added once the service has been integrated and its behaviour has been checked.",
+          "The final integration and configuration of Turnstile will be documented in this policy before the form is put into operation."
+        ]
+      },
+      "emailServices": {
+        "title": "Email delivery services",
+        "paragraphs": [
+          "Bajo Vigilancia uses Resend through its server infrastructure to send emails related to application features, including contact form notifications.",
+          "Using an email provider, such as Resend, may involve processing the data required to deliver messages. This type of communication does not in itself mean that cookies are used in the user's browser.",
+          "The configuration of email services may be updated if the website's features or providers change. Information about the processing of personal data submitted through the form is also provided in the Privacy Policy."
+        ]
+      },
+      "browserManagement": {
+        "title": "Managing storage through your browser",
+        "paragraphs": [
+          "Users can view, block or delete cookies and other stored data through their browser's privacy and security settings.",
+          "Blocking or deleting certain items may affect the operation of some website features or integrated third-party services.",
+          "Managing cookies through the browser does not replace, where legally required, the information and consent mechanisms that must be provided on the website itself."
+        ]
+      },
+      "policyUpdates": {
+        "title": "Updates to this policy",
+        "paragraphs": [
+          "This Cookie Policy may be updated when services or technologies that use cookies or other mechanisms for storing and accessing information on users' devices are added, changed or removed.",
+          "Once new features have been integrated and the relevant technical review has been completed, the information about providers, purposes, technologies used and, where applicable, available consent management options will be updated."
+        ]
+      },
+      "contact": {
+        "title": "Contact",
+        "paragraphs": [
+          "For any questions about this Cookie Policy or the use of storage technologies on this website, you can contact Bajo Vigilancia through the contact channels that will be made available on the relevant page."
+        ]
+      }
+    }
+  }
+}

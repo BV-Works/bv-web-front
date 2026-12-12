@@ -1,0 +1,92 @@
+{
+  "Legal": {
+    "title": "Legal notice",
+    "introduction": "Information about the ownership, terms of use and legal aspects relating to this website.",
+    "lastUpdated": "Last updated: December 2026.",
+    "sections": {
+      "identification": {
+        "title": "Identification details",
+        "paragraphs": [
+          "This website is owned by Bajo Vigilancia, a trade name used to identify professional activities related to music, design, audiovisual production and digital solutions development.",
+          "The owner's identification details will be added before this legal notice is finally published:"
+        ],
+        "details": [
+          {
+            "label": "Owner",
+            "value": "To be confirmed"
+          },
+          {
+            "label": "Trade name",
+            "value": "Bajo Vigilancia"
+          },
+          {
+            "label": "Tax identification number",
+            "value": "To be confirmed"
+          },
+          {
+            "label": "Address",
+            "value": "To be confirmed"
+          },
+          {
+            "label": "Email address",
+            "value": "To be confirmed"
+          }
+        ]
+      },
+      "purpose": {
+        "title": "Purpose of the website",
+        "paragraphs": [
+          "This website aims to introduce Bajo Vigilancia, its professional activities, services, projects and collaborators, and to provide a way for people interested in its work to get in touch.",
+          "The published information is primarily intended to provide information about the services offered. Enquiries, quotation requests and potential commissions will be handled through direct contact and subsequent communication between the parties.",
+          "Publishing information about a service does not in itself constitute a binding contractual offer or enable that service to be commissioned automatically through this website.",
+          "Access to and use of this website grants the status of user and implies acceptance of the provisions set out in this legal notice, insofar as they apply."
+        ]
+      },
+      "responsibility": {
+        "title": "Liability",
+        "paragraphs": [
+          "Bajo Vigilancia endeavours to ensure that the information published on this website is clear, up to date and appropriate for its intended purpose. However, it does not guarantee that the content will be free from errors, omissions or access interruptions.",
+          "The owner shall not be liable for any damage or loss arising from the use of this website or the information contained therein, except where applicable law provides otherwise.",
+          "This website may contain links to third-party websites, platforms or services. These links are provided for informational purposes or to facilitate access to external services. Bajo Vigilancia does not necessarily control their content, terms of use, privacy policies or availability. Users should therefore consult the applicable terms and policies of those platforms.",
+          "Access to this website may be temporarily interrupted due to maintenance, technical incidents, force majeure or other circumstances."
+        ]
+      },
+      "dataProtection": {
+        "title": "Personal data protection",
+        "paragraphs": [
+          "Any processing of personal data that may take place through this website will be carried out in accordance with the applicable personal data protection legislation."
+        ],
+        "linkBefore": "Information about the data controller, purposes, legal bases, recipients, retention periods and the rights of data subjects is provided in the",
+        "linkText": "Privacy Policy"
+      },
+      "intellectualProperty": {
+        "title": "Intellectual and industrial property",
+        "paragraphs": [
+          "The content of this website, including but not limited to texts, photographs, illustrations, designs, logos, graphic elements, musical compositions, recordings, audiovisual productions and code, may be protected by applicable intellectual and industrial property legislation.",
+          "The rights to such content belong to Bajo Vigilancia or to the respective authors, collaborators, clients or legitimate rights holders, as applicable. The presence of content on this website does not necessarily mean that all rights to it belong to the website owner.",
+          "Unless expressly authorised by the rights holders or permitted by law, the reproduction, distribution, public communication, transformation or any other form of exploitation of the content is prohibited without the relevant prior authorisation.",
+          "Third-party trademarks, trade names, logos and other identifying elements that may appear on this website belong to their respective owners."
+        ]
+      },
+      "externalServices": {
+        "title": "Third-party services and platforms",
+        "paragraphs": [
+          "Some features or content on this website may rely on external services, such as hosting, audiovisual playback, communication or professional profile platforms.",
+          "The use of these services may be subject to the terms, privacy policies and technologies of their respective providers. Bajo Vigilancia is not responsible for the operation of external services that it does not control."
+        ]
+      },
+      "applicableLaw": {
+        "title": "Applicable law",
+        "paragraphs": [
+          "This website and the general conditions governing access to and use of it shall be subject to the applicable Spanish and European legislation. Any dispute shall be submitted to the courts and tribunals with jurisdiction in accordance with the applicable law."
+        ]
+      },
+      "contact": {
+        "title": "Contact",
+        "linkBefore": "For any questions relating to this legal notice or the content of this website, you can contact Bajo Vigilancia through the",
+        "linkText": "contact page",
+        "paragraphs": []
+      }
+    }
+  }
+}

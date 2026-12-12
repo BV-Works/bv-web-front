@@ -1,0 +1,49 @@
+{
+  "Contact": {
+    "eyebrow": "Contacto / Nuevos proyectos",
+    "titleLine1": "¿TIENES ALGO",
+    "titleLine2": "ENTRE MANOS?",
+    "titleAccent": "HABLEMOS.",
+    "introduction": "Cuéntanos qué estás imaginando, qué necesitas o qué proyecto te gustaría poner en marcha. Estudiaremos tu propuesta y encontraremos la mejor manera de darle forma.",
+    "introEyebrow": "Hablemos de tu proyecto",
+    "introTitle": "Cada proyecto empieza con una conversación.",
+    "introDescription": "Trabajamos en proyectos creativos y digitales desde una perspectiva multidisciplinar. Si tienes una idea, una necesidad o una propuesta de colaboración, este es el punto de partida.",
+    "areasTitle": "Áreas de trabajo",
+    "areas": ["Música y sonido", "Diseño", "Desarrollo web", "Audiovisual"],
+    "faqTitle": "¿Tienes dudas?",
+    "faqLink": "Consulta las preguntas frecuentes",
+    "formEyebrow": "Formulario de contacto",
+    "formTitle": "Cuéntanos.",
+    "formDescription": "Estamos deseando conocer tu proyecto.",
+    "requiredFields": "* Campos obligatorios",
+    "honeypotLabel": "Deja este campo vacío",
+    "formSending": "Enviando mensaje...",
+    "formSuccess": "Tu mensaje se ha enviado correctamente. ¡Gracias por escribirnos!",
+    "formError": "No hemos podido enviar tu mensaje. Inténtalo de nuevo más tarde.",
+    "captchaError": "No se ha podido completar la verificación de seguridad. Inténtalo de nuevo.",
+    "fields": {
+      "name": "Nombre",
+      "namePlaceholder": "Tu nombre",
+      "email": "Email",
+      "emailPlaceholder": "email@example.com",
+      "subject": "Motivo de contacto",
+      "subjectPlaceholder": "Selecciona una opción",
+      "message": "Mensaje",
+      "messagePlaceholder": "Cuéntanos un poco sobre tu idea, proyecto o consulta..."
+    },
+    "reasons": {
+      "music": "Música y producción sonora",
+      "design": "Diseño gráfico e identidad visual",
+      "web": "Diseño y desarrollo web",
+      "audiovisual": "Producción audiovisual",
+      "collaboration": "Propuesta profesional o colaboración",
+      "other": "Otra consulta"
+    },
+    "privacy": {
+      "beforeLink": "He leído la",
+      "link": "Política de Privacidad",
+      "afterLink": "y entiendo cómo se tratarán mis datos para gestionar mi consulta."
+    },
+    "submit": "Enviar mensaje"
+  }
+}

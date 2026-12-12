@@ -1,3 +1,4 @@
+import { useTranslations } from 'next-intl';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { LinkButton } from '@/components/profile/link-button';
 import type { Profile, Link } from '@/types';
@@ -9,6 +10,7 @@ interface LinktreeViewProps {
 }
 
 export function LinktreeView({ profile, links }: LinktreeViewProps) {
+  const t = useTranslations('Profile');
   const visibleLinks = links.filter((l) => l.is_visible).sort((a, b) => a.position - b.position);
 
   return (
@@ -18,7 +20,7 @@ export function LinktreeView({ profile, links }: LinktreeViewProps) {
           {/* Profile header */}
           <div className="mb-8 flex flex-col items-center text-center">
             <Avatar className="mb-5 h-32 w-32 border-2 border-foreground/6 shadow-lg">
-              <AvatarImage src={profile.avatar_url ?? undefined} alt={profile.display_name} />
+              <AvatarImage src={profile.avatar_url ?? undefined} alt="" />
 
               <AvatarFallback className="bg-transparent font-display text-4xl">
                 {profile.display_name.slice(0, 2).toUpperCase()}
@@ -44,7 +46,7 @@ export function LinktreeView({ profile, links }: LinktreeViewProps) {
           </div>
 
           {visibleLinks.length === 0 && (
-            <p className="text-center text-sm text-muted-foreground">No links available yet.</p>
+            <p className="text-center text-sm text-muted-foreground">{t('noLinks')}</p>
           )}
         </CardContent>
       </Card>

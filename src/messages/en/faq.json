@@ -1,0 +1,12 @@
+{
+  "Faq": {
+    "eyebrow": "Frequently asked questions",
+    "title": "FAQ",
+    "introduction": "A space to answer questions about Bajo Vigilancia, our services and the way we work.",
+    "status": "Coming soon",
+    "comingSoon": "We're working on the answers.",
+    "description": "We're shaping this section to bring together useful information about our services, processes and collaborations. In the meantime, you can get in touch with us directly.",
+    "contactPrompt": "Have a question?",
+    "contactLink": "Let's talk"
+  }
+}

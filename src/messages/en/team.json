@@ -1,0 +1,10 @@
+{
+  "Team": {
+    "title": "TEAM",
+    "description": "Meet the people behind Bajo Vigilancia and discover the professionals shaping every project from concept to final delivery.",
+    "empty": "No profiles found.",
+    "carouselLabel": "Team profiles",
+    "scrollPrevious": "Scroll profiles to the left",
+    "scrollNext": "Scroll profiles to the right"
+  }
+}

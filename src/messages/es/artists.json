@@ -1,0 +1,10 @@
+{
+  "Artists": {
+    "title": "ARTISTAS",
+    "description": "Descubre nuestro catálogo de artistas y músicos.",
+    "empty": "No se han encontrado perfiles.",
+    "carouselLabel": "Perfiles de artistas",
+    "scrollPrevious": "Desplazar perfiles hacia la izquierda",
+    "scrollNext": "Desplazar perfiles hacia la derecha"
+  }
+}

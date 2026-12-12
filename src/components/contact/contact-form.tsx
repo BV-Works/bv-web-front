@@ -1,7 +1,7 @@
 'use client';
 
 import { useState, type SubmitEvent } from 'react';
-import Link from 'next/link';
+import { Link } from '@/i18n/navigation';
 import { useTranslations } from 'next-intl';
 import { contactApi } from '@/lib/api/contact.api';
 import type { ContactFormData } from '@/types/forms';
@@ -274,7 +274,7 @@ export function ContactForm() {
 
               {turnstileError && (
                 <p role="alert" className="mt-2 text-xs text-destructive">
-                  {t('formError')}
+                  {t('captchaError')}
                 </p>
               )}
             </div>
@@ -296,18 +296,14 @@ export function ContactForm() {
 
               <div
                 className="mt-4 min-h-5 text-center text-xs"
-                aria-live="polite"
+                aria-live={status === 'error' ? 'assertive' : 'polite'}
                 aria-atomic="true"
               >
                 {status === 'success' && (
                   <p className="text-green-700 dark:text-green-400">{t('formSuccess')}</p>
                 )}
 
-                {status === 'error' && (
-                  <p role="alert" className="text-destructive">
-                    {t('formError')}
-                  </p>
-                )}
+                {status === 'error' && <p className="text-destructive">{t('formError')}</p>}
               </div>
             </div>
           </fieldset>

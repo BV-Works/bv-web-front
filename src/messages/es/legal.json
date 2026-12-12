@@ -1,0 +1,92 @@
+{
+  "Legal": {
+    "title": "Aviso legal",
+    "introduction": "Información sobre la titularidad, las condiciones de uso y los aspectos legales relacionados con este sitio web.",
+    "lastUpdated": "Última actualización: diciembre de 2026.",
+    "sections": {
+      "identification": {
+        "title": "Datos identificativos",
+        "paragraphs": [
+          "El presente sitio web es titularidad de Bajo Vigilancia, nombre comercial utilizado para identificar las actividades profesionales relacionadas con la música, el diseño, la producción audiovisual y el desarrollo de soluciones digitales.",
+          "Los datos de identificación del titular se incorporarán antes de la publicación definitiva de este aviso legal:"
+        ],
+        "details": [
+          {
+            "label": "Titular",
+            "value": "Pendiente de confirmar"
+          },
+          {
+            "label": "Nombre comercial",
+            "value": "Bajo Vigilancia"
+          },
+          {
+            "label": "NIF",
+            "value": "Pendiente de confirmar"
+          },
+          {
+            "label": "Domicilio",
+            "value": "Pendiente de confirmar"
+          },
+          {
+            "label": "Correo electrónico",
+            "value": "Pendiente de confirmar"
+          }
+        ]
+      },
+      "purpose": {
+        "title": "Objeto del sitio web",
+        "paragraphs": [
+          "Este sitio web tiene como finalidad presentar Bajo Vigilancia, sus actividades profesionales, servicios, proyectos y colaboradores, así como facilitar el contacto con las personas interesadas en sus propuestas.",
+          "La información publicada tiene carácter principalmente informativo y de presentación de servicios. Las consultas, solicitudes de presupuesto y posibles encargos se gestionarán mediante contacto directo y comunicación posterior entre las partes.",
+          "La publicación de información sobre un servicio no constituye por sí misma una oferta contractual vinculante ni implica la contratación automática de dicho servicio a través del sitio web.",
+          "El acceso y uso del sitio web atribuye la condición de usuario e implica la aceptación de las disposiciones recogidas en este aviso legal, en la medida en que resulten aplicables."
+        ]
+      },
+      "responsibility": {
+        "title": "Responsabilidad",
+        "paragraphs": [
+          "Bajo Vigilancia procura que la información publicada en este sitio web sea clara, actualizada y adecuada a su finalidad. No obstante, no garantiza la ausencia de errores, omisiones o interrupciones en el acceso a los contenidos.",
+          "El titular no será responsable de los daños o perjuicios que pudieran derivarse del uso del sitio web o de la información contenida en él, salvo en aquellos supuestos en los que la legislación aplicable establezca lo contrario.",
+          "Este sitio web puede incluir enlaces a páginas, plataformas o servicios de terceros. Dichos enlaces se facilitan con finalidad informativa o para permitir el acceso a servicios externos. Bajo Vigilancia no controla necesariamente sus contenidos, condiciones de uso, políticas de privacidad o disponibilidad, por lo que cada usuario deberá consultar las condiciones aplicables en dichas plataformas.",
+          "El acceso al sitio web puede verse interrumpido temporalmente por tareas de mantenimiento, incidencias técnicas, causas de fuerza mayor u otras circunstancias."
+        ]
+      },
+      "dataProtection": {
+        "title": "Protección de datos personales",
+        "paragraphs": [
+          "El tratamiento de los datos personales que pueda realizarse a través de este sitio web se llevará a cabo conforme a la normativa vigente en materia de protección de datos personales."
+        ],
+        "linkBefore": "La información relativa al responsable del tratamiento, las finalidades, las bases jurídicas, los destinatarios, los plazos de conservación y los derechos de las personas interesadas se detallará en la",
+        "linkText": "Política de privacidad"
+      },
+      "intellectualProperty": {
+        "title": "Propiedad intelectual e industrial",
+        "paragraphs": [
+          "Los contenidos de este sitio web, incluyendo, entre otros, textos, fotografías, ilustraciones, diseños, logotipos, elementos gráficos, composiciones musicales, grabaciones, producciones audiovisuales y código, pueden estar protegidos por la normativa aplicable en materia de propiedad intelectual e industrial.",
+          "Los derechos sobre dichos contenidos corresponderán a Bajo Vigilancia o a sus respectivos autores, colaboradores, clientes o titulares legítimos, según corresponda. La presencia de un contenido en este sitio web no implica necesariamente que todos sus derechos pertenezcan al titular del sitio.",
+          "Salvo autorización expresa de sus titulares o en los casos permitidos legalmente, queda prohibida la reproducción, distribución, comunicación pública, transformación o cualquier otra forma de explotación de los contenidos sin la autorización previa correspondiente.",
+          "Las marcas, nombres comerciales, logotipos y otros elementos identificativos de terceros que puedan aparecer en el sitio web pertenecen a sus respectivos titulares."
+        ]
+      },
+      "externalServices": {
+        "title": "Servicios y plataformas de terceros",
+        "paragraphs": [
+          "Algunas funcionalidades o contenidos del sitio web pueden apoyarse en servicios externos, como plataformas de alojamiento, reproducción audiovisual, comunicación o presentación de perfiles profesionales.",
+          "El uso de dichos servicios puede estar sujeto a condiciones, políticas de privacidad y tecnologías propias de sus respectivos proveedores. Bajo Vigilancia no será responsable de las condiciones de funcionamiento de servicios externos que no controle."
+        ]
+      },
+      "applicableLaw": {
+        "title": "Legislación aplicable",
+        "paragraphs": [
+          "El presente sitio web y las condiciones generales de acceso y uso se regirán por la legislación española y europea que resulte aplicable. Cualquier controversia se resolverá ante los juzgados y tribunales que correspondan conforme a la normativa vigente."
+        ]
+      },
+      "contact": {
+        "title": "Contacto",
+        "linkBefore": "Para cualquier consulta relacionada con este aviso legal o con los contenidos del sitio web, puedes ponerte en contacto con Bajo Vigilancia a través de la página de",
+        "linkText": "contacto",
+        "paragraphs": []
+      }
+    }
+  }
+}

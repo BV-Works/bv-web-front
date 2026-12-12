@@ -1,0 +1,64 @@
+{
+  "Accessibility": {
+    "title": "Accesibilidad",
+    "introduction": "Declaración de accesibilidad del sitio web de Bajo Vigilancia, criterios contemplados durante su desarrollo y canales para comunicar posibles incidencias.",
+    "sections": {
+      "declaration": {
+        "title": "Declaración de accesibilidad",
+        "paragraphs": [
+          "Bajo Vigilancia se compromete a trabajar para que este sitio web resulte accesible al mayor número posible de personas, con independencia de sus capacidades o de la tecnología utilizada para acceder a sus contenidos.",
+          "Durante el diseño, desarrollo y evolución del sitio se tienen en cuenta como referencias las Pautas de Accesibilidad para el Contenido Web (WCAG) y los principios de la norma UNE-EN 301 549. Estas referencias orientan el trabajo, pero no implican por sí mismas una declaración de conformidad."
+        ]
+      },
+      "compliance": {
+        "title": "Situación de cumplimiento",
+        "paragraphs": [
+          "La accesibilidad del sitio web forma parte de un proceso continuo de revisión y mejora que se desarrollará a medida que se incorporen y evolucionen sus contenidos y funcionalidades.",
+          "En esta fase no se declara un nivel de conformidad total con WCAG o UNE-EN 301 549, ya que dicha conformidad deberá comprobarse mediante las revisiones y evaluaciones correspondientes. Esta declaración describe los criterios de trabajo y los objetivos de accesibilidad, y no constituye una certificación independiente de conformidad."
+        ]
+      },
+      "measures": {
+        "title": "Medidas y criterios de accesibilidad",
+        "paragraphs": [
+          "Durante el diseño, desarrollo y revisión del sitio se contemplan, entre otros, los siguientes aspectos:"
+        ],
+        "items": [
+          "Uso de una estructura semántica adecuada para organizar encabezados y contenidos.",
+          "Posibilidad de navegar mediante teclado por los elementos interactivos.",
+          "Indicadores de foco visibles para identificar los elementos que reciben interacción.",
+          "Uso de etiquetas y nombres accesibles en controles y formularios cuando resulta necesario.",
+          "Incorporación de textos alternativos en las imágenes relevantes para la comprensión del contenido.",
+          "Identificación adecuada de los elementos decorativos para evitar que generen información innecesaria a las tecnologías de asistencia.",
+          "Diseño adaptable a diferentes tamaños de pantalla y dispositivos.",
+          "Atención a la legibilidad, el contraste y la separación visual de los elementos interactivos."
+        ]
+      },
+      "limitations": {
+        "title": "Contenido potencialmente no accesible",
+        "paragraphs": [
+          "Algunos contenidos audiovisuales o materiales integrados desde plataformas de terceros pueden presentar barreras de accesibilidad que no dependan completamente del desarrollo de este sitio web.",
+          "Asimismo, determinados contenidos, componentes o funcionalidades pueden requerir revisiones adicionales, especialmente a medida que se incorporen nuevas secciones, formularios, reproductores multimedia o servicios externos.",
+          "Las posibles limitaciones detectadas se revisarán progresivamente y, cuando resulte viable, se buscarán alternativas o mejoras para facilitar el acceso a los contenidos."
+        ]
+      },
+      "technologies": {
+        "title": "Tecnologías utilizadas",
+        "paragraphs": [
+          "La accesibilidad del sitio se apoya en tecnologías web estándar, como HTML, CSS y JavaScript. Cuando resulta necesario para aportar información semántica o mejorar la interacción con tecnologías de asistencia, se utilizan atributos y patrones WAI-ARIA de forma complementaria al HTML semántico."
+        ]
+      },
+      "contact": {
+        "title": "Observaciones y contacto",
+        "paragraphs": [
+          "Si encuentras alguna barrera de acceso, dificultad de navegación o problema relacionado con la accesibilidad de este sitio web, puedes comunicarlo para que pueda ser revisado."
+        ],
+        "linkBefore": "Para comunicar cualquier incidencia relacionada con la accesibilidad, puedes utilizar la página de",
+        "linkText": "contacto"
+      }
+    },
+    "dates": {
+      "prepared": "Fecha de preparación: pendiente de confirmar.",
+      "reviewed": "Última revisión: pendiente de confirmar."
+    }
+  }
+}
